@@ -35,7 +35,7 @@ jobs:
       - name: Préparer le site
         run: |
           mkdir -p _site/data
-          cp index.html style.css app.js _site/
+          cp -r index.html style.css app.js assets _site/
           cp data/scenes.json _site/data/
           if [ -f data/latest.json ]; then cp data/latest.json _site/data/; fi
 

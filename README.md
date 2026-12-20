@@ -17,6 +17,7 @@ Chaque matin vers 6 h (heure de Genève), une tâche planifiée Claude écrit `d
 
 ```
 index.html, style.css, app.js   la page (les 8 dessins de la section Image sont dans app.js)
+assets/                         l'image de la salle de classe (en tête) et sa version floutée (fond)
 data/latest.json                la série du jour, écrite chaque matin par Claude
 data/scenes.json                les 8 scènes : titre, description, mots utiles
 data/archive/                   les séries des 30 derniers jours (non publiées)

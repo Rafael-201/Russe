@@ -70,6 +70,7 @@ function renderCover(){
   const L=lvl(),dl=S.data&&dateLabel(S.data.date);
   $("#lb-level").textContent=S.level?LEVELS[S.level]:"à choisir";
   $("#lb-date").textContent=dl?dl.ru:"—";
+  $("#bd-line").textContent=dl?`Урок · ${dl.ru.replace(/ \d{4}$/,"")}`:"Урок дня";
   $("#lb-theme").textContent=L&&T(L.theme)?L.theme:"—";
   document.querySelectorAll("[data-act=lvl]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===S.level)));
   const note=$("#datenote");
@@ -180,7 +181,7 @@ function setTab(t){if(!TABS.includes(t))t="traduction";S.tab=t;
   document.querySelectorAll("#main>[data-sec]").forEach(s=>s.hidden=s.dataset.sec!==t)}
 function renderAll(){
   const main=$("#main");$("#tabs").hidden=!(S.level&&S.data&&lvl());renderCover();
-  if(!S.level){main.innerHTML=`<section class="sheet"><h2>Quel est ton niveau ?</h2><p class="lead">Les phrases, les questions et le vocabulaire s'adaptent à ton niveau. Tu pourras le changer à tout moment sur la couverture du cahier.</p>
+  if(!S.level){main.innerHTML=`<section class="sheet"><h2>Quel est ton niveau ?</h2><p class="lead">Les phrases, les questions et le vocabulaire s'adaptent à ton niveau. Tu pourras le changer à tout moment juste sous le tableau.</p>
     <div class="choose">${LVINFO.map(([l,n,d])=>`<button class="lv" data-act="lvl" data-l="${l}"><strong>${l}</strong><span>${n}</span><small>${d}</small></button>`).join("")}</div></section>`;return}
   if(S.error){main.innerHTML=`<section class="sheet"><h2>Le cahier n'a pas pu s'ouvrir</h2><p class="lead">${esc(S.error)}</p><div class="acts"><button class="btn" data-act="reload">Réessayer</button></div></section>`;return}
   if(!S.data){main.innerHTML=`<section class="sheet"><div class="loading"><b>Минуточку…</b>Ouverture du cahier.</div></section>`;return}
