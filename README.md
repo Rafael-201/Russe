@@ -1,7 +1,7 @@
 # Russe au quotidien
 
 Mon cahier de russe : une nouvelle série d'exercices chaque matin, pour les niveaux A1, A2 et B1.
-Publié sur GitHub Pages à l'adresse `https://rafael-201.github.io/russe/`, et ouvert depuis le cahier posé sur le bureau du Centre de contrôle.
+Publié sur GitHub Pages à l'adresse `https://rafael-201.github.io/Russe/`, et ouvert depuis le cahier posé sur le bureau du Centre de contrôle.
 
 - **Traduction** : 5 phrases (3 du français vers le russe, 2 du russe vers le français), avec la réponse et une correction détaillée (autres façons de le dire, mot à mot, points à retenir, astuce).
 - **Image** : une scène illustrée à décrire, avec des mots utiles et une description modèle.
