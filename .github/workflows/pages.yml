@@ -1,0 +1,57 @@
+name: Publication du cahier de russe
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  # 1. Vérifier et préparer le site
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Vérifier les fichiers publiés
+        run: |
+          python3 -c "import json; json.load(open('data/scenes.json'))"
+          if [ -f data/latest.json ]; then python3 outils/valider.py --any-date --sans-archive; else echo "Pas encore de série : le site s'affichera dès la première."; fi
+          if grep -RInE "(ghp_|github_pat_|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY)" --exclude-dir=.git --exclude-dir=.github .; then
+            echo "Motif de secret détecté : publication annulée." && exit 1
+          fi
+
+      - name: Préparer le site
+        run: |
+          mkdir -p _site/data
+          cp index.html style.css app.js _site/
+          cp data/scenes.json _site/data/
+          if [ -f data/latest.json ]; then cp data/latest.json _site/data/; fi
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  # 2. Publier
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

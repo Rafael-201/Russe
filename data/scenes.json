@@ -1,0 +1,293 @@
+{
+ "_aide": "Les 8 scènes illustrées de la section Images. Le dessin de chaque scène est dans app.js (même id). La tâche du matin lit la description pour écrire la description modèle.",
+ "scenes": [
+  {
+   "id": "cuisine",
+   "ru": "Ку'хня у'тром",
+   "fr": "La cuisine le matin",
+   "description": "Une cuisine le matin : une femme debout près de la table, une théière rouge et deux tasses sur la table, du pain, un chat gris assis sur une chaise, une fenêtre avec le soleil et des collines vertes, une horloge au mur qui indique 8 heures.",
+   "mots": [
+    {
+     "ru": "ку'хня",
+     "fr": "cuisine"
+    },
+    {
+     "ru": "ча'йник",
+     "fr": "théière"
+    },
+    {
+     "ru": "ча'шка",
+     "fr": "tasse"
+    },
+    {
+     "ru": "ко'шка",
+     "fr": "chat"
+    },
+    {
+     "ru": "стул",
+     "fr": "chaise"
+    },
+    {
+     "ru": "часы'",
+     "fr": "horloge"
+    },
+    {
+     "ru": "хлеб",
+     "fr": "pain"
+    }
+   ]
+  },
+  {
+   "id": "parc-hiver",
+   "ru": "Зи'мний парк",
+   "fr": "Un parc en hiver",
+   "description": "Un parc en hiver : de la neige partout, des sapins enneigés, un bonhomme de neige avec un chapeau noir et un nez en carotte, un enfant en manteau rouge qui tire une luge, un banc en bois, il neige.",
+   "mots": [
+    {
+     "ru": "зима'",
+     "fr": "hiver"
+    },
+    {
+     "ru": "снег",
+     "fr": "neige"
+    },
+    {
+     "ru": "ёлка",
+     "fr": "sapin"
+    },
+    {
+     "ru": "снегови'к",
+     "fr": "bonhomme de neige"
+    },
+    {
+     "ru": "са'нки",
+     "fr": "luge"
+    },
+    {
+     "ru": "ребёнок",
+     "fr": "enfant"
+    },
+    {
+     "ru": "скаме'йка",
+     "fr": "banc"
+    }
+   ]
+  },
+  {
+   "id": "plage",
+   "ru": "Пляж ле'том",
+   "fr": "La plage en été",
+   "description": "Une plage en été : la mer bleue, un grand soleil, un parasol rayé rouge et blanc, une personne allongée sur une serviette rose, un ballon rouge et blanc, un voilier au loin, deux mouettes dans le ciel.",
+   "mots": [
+    {
+     "ru": "мо'ре",
+     "fr": "mer"
+    },
+    {
+     "ru": "пляж",
+     "fr": "plage"
+    },
+    {
+     "ru": "со'лнце",
+     "fr": "soleil"
+    },
+    {
+     "ru": "зо'нтик",
+     "fr": "parasol"
+    },
+    {
+     "ru": "мяч",
+     "fr": "ballon"
+    },
+    {
+     "ru": "ло'дка",
+     "fr": "bateau"
+    },
+    {
+     "ru": "песо'к",
+     "fr": "sable"
+    }
+   ]
+  },
+  {
+   "id": "rue-pluie",
+   "ru": "У'лица под дождём",
+   "fr": "Une rue sous la pluie",
+   "description": "Une rue de ville sous la pluie : des immeubles gris, un bus jaune sur la route, un feu de circulation au rouge, un homme avec un parapluie noir sur le trottoir, une flaque d'eau, un café avec une enseigne rouge « КАФЕ ».",
+   "mots": [
+    {
+     "ru": "у'лица",
+     "fr": "rue"
+    },
+    {
+     "ru": "дождь",
+     "fr": "pluie"
+    },
+    {
+     "ru": "авто'бус",
+     "fr": "bus"
+    },
+    {
+     "ru": "светофо'р",
+     "fr": "feu"
+    },
+    {
+     "ru": "зонт",
+     "fr": "parapluie"
+    },
+    {
+     "ru": "лу'жа",
+     "fr": "flaque"
+    },
+    {
+     "ru": "кафе'",
+     "fr": "café"
+    }
+   ]
+  },
+  {
+   "id": "chambre",
+   "ru": "Ко'мната ве'чером",
+   "fr": "Une chambre le soir",
+   "description": "Une chambre le soir : par la fenêtre on voit la lune et des étoiles, un lit avec une couverture bleue, un ordinateur portable ouvert sur le lit, une lampe allumée sur une table de nuit, une étagère avec des livres, un chien qui dort sur un tapis rouge.",
+   "mots": [
+    {
+     "ru": "ко'мната",
+     "fr": "chambre"
+    },
+    {
+     "ru": "крова'ть",
+     "fr": "lit"
+    },
+    {
+     "ru": "ла'мпа",
+     "fr": "lampe"
+    },
+    {
+     "ru": "по'лка",
+     "fr": "étagère"
+    },
+    {
+     "ru": "ноутбу'к",
+     "fr": "ordinateur portable"
+    },
+    {
+     "ru": "соба'ка",
+     "fr": "chien"
+    },
+    {
+     "ru": "ковёр",
+     "fr": "tapis"
+    }
+   ]
+  },
+  {
+   "id": "marche",
+   "ru": "На ры'нке",
+   "fr": "Au marché",
+   "description": "Un marché : un stand avec un auvent rayé vert et blanc, des pommes rouges, des oranges et des bananes, une balance, une pancarte de prix « 100 ₽ », un vendeur en chemise blanche avec un tablier vert derrière le comptoir, une cliente en violet avec un sac jaune.",
+   "mots": [
+    {
+     "ru": "ры'нок",
+     "fr": "marché"
+    },
+    {
+     "ru": "фру'кты",
+     "fr": "fruits"
+    },
+    {
+     "ru": "я'блоки",
+     "fr": "pommes"
+    },
+    {
+     "ru": "апельси'ны",
+     "fr": "oranges"
+    },
+    {
+     "ru": "бана'ны",
+     "fr": "bananes"
+    },
+    {
+     "ru": "продаве'ц",
+     "fr": "vendeur"
+    },
+    {
+     "ru": "весы'",
+     "fr": "balance"
+    }
+   ]
+  },
+  {
+   "id": "gare",
+   "ru": "На вокза'ле",
+   "fr": "À la gare",
+   "description": "Une gare : un train bleu avec une bande rouge à quai, un tableau des départs (Moscou 9:30, Kazan 10:05), une grande horloge qui indique 9 h 15, un voyageur en veste orange avec un sac à dos vert et une valise à roulettes.",
+   "mots": [
+    {
+     "ru": "вокза'л",
+     "fr": "gare"
+    },
+    {
+     "ru": "по'езд",
+     "fr": "train"
+    },
+    {
+     "ru": "платфо'рма",
+     "fr": "quai"
+    },
+    {
+     "ru": "чемода'н",
+     "fr": "valise"
+    },
+    {
+     "ru": "часы'",
+     "fr": "horloge"
+    },
+    {
+     "ru": "пассажи'р",
+     "fr": "voyageur"
+    },
+    {
+     "ru": "расписа'ние",
+     "fr": "horaires"
+    }
+   ]
+  },
+  {
+   "id": "cafe",
+   "ru": "В кафе' ве'чером",
+   "fr": "Au café le soir",
+   "description": "Un café le soir : deux amis assis à une table ronde discutent, un homme en pull rouge et une femme blonde en pull bleu, deux tasses de café, une part de gâteau, une lampe suspendue, une plante verte, et par la grande fenêtre les lumières de la ville la nuit.",
+   "mots": [
+    {
+     "ru": "кафе'",
+     "fr": "café"
+    },
+    {
+     "ru": "друзья'",
+     "fr": "amis"
+    },
+    {
+     "ru": "ча'шка",
+     "fr": "tasse"
+    },
+    {
+     "ru": "торт",
+     "fr": "gâteau"
+    },
+    {
+     "ru": "ла'мпа",
+     "fr": "lampe"
+    },
+    {
+     "ru": "окно'",
+     "fr": "fenêtre"
+    },
+    {
+     "ru": "разгова'ривать",
+     "fr": "discuter"
+    }
+   ]
+  }
+ ]
+}
