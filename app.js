@@ -54,9 +54,9 @@ const LVINFO=[["A1","Débutant","Tu connais l'alphabet et quelques mots ; tu fai
 const TASK={A1:"Écris 3 ou 4 phrases simples : qu'y a-t-il sur l'image ? Tu peux commencer par « На картинке есть… ».",
 A2:"Décris l'image en 4 à 6 phrases : où est-on, qui est là, que font les gens, quel temps fait-il ?",
 B1:"Décris l'image en 6 à 10 phrases, puis imagine ce qui s'est passé juste avant ou ce qui va se passer ensuite."};
-const TABS=["traduction","images","questions","vocabulaire"];
+const TABS=["bases","traduction","images","questions","vocabulaire"];
 
-const S={level:LS.get("ru-level",null),tab:TABS.includes(location.hash.slice(1))?location.hash.slice(1):"traduction",
+const S={level:LS.get("ru-level",null),tab:TABS.includes(location.hash.slice(1))?location.hash.slice(1):"bases",
   data:null,scenes:{},error:null,drafts:{},shown:{},quiz:null,lastTa:null,review:A(LS.get("ru-review",[]))};
 const lvl=()=>S.data&&S.data.niveaux&&S.data.niveaux[S.level];
 const dayKey=()=>`${S.data?S.data.date:"x"}-${S.level}`;
@@ -75,6 +75,51 @@ function renderCover(){
   document.querySelectorAll("[data-act=lvl]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===S.level)));
   const note=$("#datenote");
   if(S.data&&S.data.date!==ymd(new Date())&&dl){note.hidden=false;note.textContent=`La série du jour arrive chaque matin vers 6 h. En attendant, voici celle du ${dl.fr}.`}else note.hidden=true;
+}
+
+/* ---------- bases : conjugaison, texte à trous, les six cas ---------- */
+const PRON=["я","ты","он / она","мы","вы","они"];
+const CAS={nominatif:["Nominatif","le sujet : qui ? quoi ?"],genitif:["Génitif","absence, possession, quantité : de qui ? de quoi ?"],datif:["Datif","le destinataire : à qui ?"],
+  accusatif:["Accusatif","le complément direct : qui ? quoi ?"],instrumental:["Instrumental","avec qui ? avec quoi ? par quel moyen ?"],prepositionnel:["Prépositionnel","où ? de quoi parle-t-on ?"]};
+const BS=()=>(lvl()&&lvl().bases)||{};
+const conjAll=i=>PRON.every((_,j)=>S.shown[`c${i}-${j}`]);
+function conjArt(i){
+  const v=A(BS().conjugaison)[i];if(!v)return"";const f=A(v.formes),all=conjAll(i);
+  return `<article class="ex" id="b-c${i}"><span class="n">${i+1}.</span><p class="kind">${esc(v.type)}</p>
+  <p class="src"><span lang="ru">${esc(stress(v.verbe))}</span> <span class="gl">— ${esc(v.fr)}</span></p>
+  <div class="conj">${PRON.map((p,j)=>{const on=S.shown[`c${i}-${j}`];
+    return `<span class="pr" lang="ru">${p}</span><button class="cell${on?" on":""}" data-act="cell" data-i="${i}" data-j="${j}" ${on?'lang="ru"':`aria-label="Voir la forme avec ${p}"`}>${on?esc(stress(f[j])):"?"}</button>`}).join("")}</div>
+  <div class="acts"><button class="btn${all?" ghost":""}" data-act="conjall" data-i="${i}">${all?"Tout masquer":"Tout afficher"}</button></div>
+  ${all?`<div class="res">${T(v.remarque)?`<div class="rule"><b>Comment ça marche</b><p>${esc(v.remarque)}</p></div>`:""}${v.exemple&&T(v.exemple.ru)?`<div><span class="lbl">Exemple</span><p class="fix" lang="ru">${esc(v.exemple.ru)}</p><p class="note">${esc(v.exemple.fr)}</p></div>`:""}</div>`:""}</article>`;
+}
+function trousArt(){
+  const t=BS().trous;if(!t||!T(t.texte))return"";const h=A(t.trous),all=h.length&&h.every((_,n)=>S.shown["h"+(n+1)]);
+  const txt=esc(t.texte).replace(/\{(\d+)\}/g,(m,n)=>{const x=h[n-1];if(!x)return m;const on=S.shown["h"+n];
+    return `<button class="hole${on?" on":""}" data-act="hole" data-n="${n}" ${on?"":`aria-label="Trou ${n} : ${esc(plain(x.base))}, voir la réponse"`}><sup>${n}</sup>${on?esc(x.reponse):`<span class="blank"></span><span class="bs">(${esc(stress(x.base))})</span>`}</button>`});
+  return `<article class="ex" id="b-trous"><span class="n">1.</span><p class="kind">${esc(t.titre)}</p>
+  <p class="trous" lang="ru">${txt}</p>${S.shown.htr?`<p class="fr-tr">${esc(t.fr)}</p>`:""}
+  <div class="acts"><button class="btn${all?" ghost":""}" data-act="holes">${all?"Masquer les réponses":"Voir toutes les réponses"}</button><button class="btn ghost" data-act="htr">${S.shown.htr?"Masquer la traduction":"Voir la traduction"}</button></div>
+  ${all?`<div class="res"><span class="lbl">Pourquoi ces formes</span><ol class="why">${h.map(x=>`<li><p><b lang="ru">${esc(stress(x.base))} → ${esc(x.reponse)}</b> <small>${esc(x.indice)}</small></p><p>${esc(x.pourquoi)}</p></li>`).join("")}</ol></div>`:""}</article>`;
+}
+function hl(ru,cle){const i=T(cle)?ru.indexOf(cle):-1;return i<0?esc(ru):esc(ru.slice(0,i))+`<mark>${esc(cle)}</mark>`+esc(ru.slice(i+cle.length))}
+function casRes(i){
+  const c=A(BS().cas)[i];if(!c||!S.shown["k"+i])return"";const n=(CAS[c.cas]||[c.cas])[0];
+  return `<div class="res"><div><span class="lbl">Réponse</span><div class="fix" lang="ru">${hl(c.ru,c.cle)}</div></div><p class="note">D'autres formulations peuvent aussi être justes.</p>
+  <div class="rule"><b>${esc(n)} : <span lang="ru">${esc(c.cle)}</span></b><p>${esc(c.pourquoi)}</p><p class="note">${esc(c.regle)}</p></div></div>`;
+}
+function casArt(c,i){const k="k"+i,[n,q]=CAS[c.cas]||[c.cas,""];
+  return `<article class="ex"><span class="n">${i+1}.</span><p class="kind"><b class="case">${esc(n)}</b> · ${esc(q)}</p>
+  <p class="src">${esc(c.fr)}</p><p class="kind">Mot à décliner : <span lang="ru" class="bw">${esc(stress(c.base))}</span></p>
+  <label class="sr" for="ta-${k}">Ta traduction</label><textarea id="ta-${k}" data-k="${k}" lang="ru" placeholder="Écris ta traduction en russe (facultatif)…" spellcheck="false" autocomplete="off">${esc(S.drafts[k]||"")}</textarea>
+  <div class="acts"><button class="btn" data-act="show" data-k="${k}">${S.shown[k]?"Masquer la réponse":"Voir la réponse"}</button></div>
+  <div id="res-${k}">${casRes(i)}</div></article>`}
+function secBases(){
+  const b=BS(),cj=A(b.conjugaison),cs=A(b.cas);
+  if(!cj.length&&!b.trous&&!cs.length)return `<section class="sheet" data-sec="bases"><h2>Les bases</h2><p class="lead">Cette série n'a pas encore d'exercices de base : ils arrivent avec la série de demain matin.</p></section>`;
+  return `<section class="sheet" data-sec="bases"><h2>Les bases</h2><p class="lead">La grammaire à fixer : conjuguer au présent, compléter un texte, puis une phrase pour chacun des six cas.</p>
+  ${cj.length?`<h3 class="bh">Conjuguer au présent</h3><p class="note">Dis chaque forme dans ta tête, puis touche la case pour vérifier.</p>${cj.map((_,i)=>conjArt(i)).join("")}`:""}
+  ${b.trous?`<h3 class="bh">Texte à trous</h3><p class="note">Mets chaque mot entre parenthèses à la bonne forme. Touche un trou pour voir la réponse.</p>${trousArt()}`:""}
+  ${cs.length?`<h3 class="bh">Les six cas</h3><p class="note">Une phrase par cas, à traduire en russe. Le mot à décliner est donné sous la phrase.</p>${cs.map(casArt).join("")}`:""}</section>`;
 }
 
 /* ---------- traduction ---------- */
@@ -176,7 +221,7 @@ function startQuiz(){
 }
 
 /* ---------- page ---------- */
-function setTab(t){if(!TABS.includes(t))t="traduction";S.tab=t;
+function setTab(t){if(!TABS.includes(t))t="bases";S.tab=t;
   document.querySelectorAll("[data-act=tab]").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.t===t)));
   document.querySelectorAll("#main>[data-sec]").forEach(s=>s.hidden=s.dataset.sec!==t)}
 function renderAll(){
@@ -186,7 +231,7 @@ function renderAll(){
   if(S.error){main.innerHTML=`<section class="sheet"><h2>Le cahier n'a pas pu s'ouvrir</h2><p class="lead">${esc(S.error)}</p><div class="acts"><button class="btn" data-act="reload">Réessayer</button></div></section>`;return}
   if(!S.data){main.innerHTML=`<section class="sheet"><div class="loading"><b>Минуточку…</b>Ouverture du cahier.</div></section>`;return}
   if(!lvl()){main.innerHTML=`<section class="sheet"><h2>Pas de série pour ce niveau</h2><p class="lead">La série de ce jour ne contient pas le niveau ${esc(S.level)}.</p></section>`;return}
-  main.innerHTML=secTrad()+secImg()+secQ()+secVoc();setTab(S.tab);
+  main.innerHTML=secBases()+secTrad()+secImg()+secQ()+secVoc();setTab(S.tab);
   const g=S.data.generated_at?new Date(S.data.generated_at):null;
   $("#foot").textContent=`Série préparée par Claude${g&&!isNaN(g)?` le ${g.toLocaleDateString("fr-FR",{day:"numeric",month:"long"})} à ${g.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})}`:""}. Une nouvelle série arrive chaque matin.`;
 }
@@ -203,7 +248,7 @@ async function load(){
 
 /* ---------- actions ---------- */
 function insert(ta,txt){if(!ta)return;const s=ta.selectionStart??ta.value.length,e=ta.selectionEnd??s;ta.setRangeText(txt,s,e,"end");ta.dispatchEvent(new Event("input",{bubbles:true}));ta.focus()}
-const RES={t:i=>tradRes(i),q:i=>qRes(i)};
+const RES={t:i=>tradRes(i),q:i=>qRes(i),k:i=>casRes(i)};
 document.addEventListener("click",e=>{
   const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
   if(a==="lvl"){S.level=b.dataset.l;LS.set("ru-level",S.level);loadDayState();renderAll()}
@@ -212,6 +257,11 @@ document.addEventListener("click",e=>{
   else if(a==="show"){const k=b.dataset.k;S.shown[k]=!S.shown[k];saveShown();
     const box=$("#res-"+k);if(k==="i")box.innerHTML=imgRes();else box.innerHTML=RES[k[0]](Number(k.slice(1)));
     b.textContent=k==="i"?(S.shown[k]?"Masquer la description modèle":"Voir une description modèle"):k[0]==="q"?(S.shown[k]?"Masquer les réponses":"Voir des réponses possibles"):(S.shown[k]?"Masquer la réponse":"Voir la réponse")}
+  else if(a==="cell"){const k=`c${b.dataset.i}-${b.dataset.j}`;S.shown[k]=!S.shown[k];saveShown();$("#b-c"+b.dataset.i).outerHTML=conjArt(Number(b.dataset.i))}
+  else if(a==="conjall"){const i=Number(b.dataset.i),on=!conjAll(i);PRON.forEach((_,j)=>S.shown[`c${i}-${j}`]=on);saveShown();$("#b-c"+i).outerHTML=conjArt(i)}
+  else if(a==="hole"){const k="h"+b.dataset.n;S.shown[k]=!S.shown[k];saveShown();$("#b-trous").outerHTML=trousArt()}
+  else if(a==="holes"){const h=A((BS().trous||{}).trous),on=!h.every((_,n)=>S.shown["h"+(n+1)]);h.forEach((_,n)=>S.shown["h"+(n+1)]=on);saveShown();$("#b-trous").outerHTML=trousArt()}
+  else if(a==="htr"){S.shown.htr=!S.shown.htr;saveShown();$("#b-trous").outerHTML=trousArt()}
   else if(a==="tr"){const p=$("#tr-q"+b.dataset.i);p.hidden=!p.hidden;b.textContent=p.hidden?"Voir la traduction":"Masquer la traduction"}
   else if(a==="ins"){const ta=$("#ta-i");const v=ta.value;insert(ta,(v&&!/\s$/.test(v)?" ":"")+b.dataset.w)}
   else if(a==="flip")b.setAttribute("aria-pressed",String(b.getAttribute("aria-pressed")!=="true"));

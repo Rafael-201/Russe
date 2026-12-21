@@ -14,13 +14,24 @@ Il n'a pas de clavier russe : il traduit surtout dans sa tête ou à voix haute,
 - **A2** : phrases de 6 à 11 mots, avec passé et futur, génitif, datif, verbes de mouvement simples. Questions sur les habitudes, les souvenirs et les projets.
 - **B1** : phrases de 9 à 16 mots, avec aspects perfectif et imperfectif, conditionnel en бы, subordonnées (который, чтобы, если), connecteurs logiques. Questions qui demandent un avis argumenté.
 
+## Section « Bases » (grammaire)
+
+Trois exercices par niveau, sur le même thème du jour quand c'est naturel :
+
+- **Conjugaison au présent** : 3 verbes **imperfectifs** (un perfectif n'a pas de présent), jamais vus dans les 30 derniers jours pour ce niveau (`--deja-vus`, clé `verbes`). Les 6 formes dans l'ordre я, ты, он/она, мы, вы, они, **avec l'accent tonique** (apostrophe), car l'accent bouge souvent.
+  - A1 : verbes réguliers très courants des deux conjugaisons (читать, говорить…) et un irrégulier fréquent (пить, есть, жить, хотеть…).
+  - A2 : verbes à alternance (писать → пишу, любить → люблю, платить → плачу), accent mobile, irréguliers (мочь, идти, ехать, брать…).
+  - B1 : pronominaux en -ся, verbes en -авать et en -овать/-евать, irréguliers moins fréquents (вставать, жечь, класть…).
+- **Texte à trous** : un petit texte suivi (3 à 4 phrases en A1, 4 à 5 en A2, 4 à 6 en B1) avec exactement **6 trous** notés `{1}` à `{6}` dans l'ordre. Chaque trou donne la forme du dictionnaire (`base`, avec accent) ; l'élève doit la décliner ou la conjuguer. Mélanger cas (avec prépositions) et conjugaison. En A1 un mot seul par trou ; en B1, des groupes adjectif + nom et des pluriels.
+- **Les six cas** : **6 phrases à traduire du français vers le russe**, une par cas, toujours dans l'ordre nominatif, génitif, datif, accusatif, instrumental, prépositionnel. `cle` est le mot (ou le groupe) au cas travaillé, recopié **exactement** tel qu'il est dans `ru` (il y est surligné) ; `base` est sa forme du dictionnaire avec accent. Varier les emplois d'un jour à l'autre (prépositions, négation, âge, nombres, verbes qui gouvernent un cas…). A1 : singulier, phrases courtes ; A2 : aussi des pluriels simples et les nombres ; B1 : groupes adjectif + nom, pluriels, prépositions moins courantes (благодаря, кроме, между, вместо…).
+
 ## Règles générales
 
 - Un **thème du quotidien** par niveau et par jour (voyage, travail, cuisine, ville, santé, loisirs, hôtel, météo, famille, achats, études, sport…). Varier d'un jour à l'autre et d'un niveau à l'autre ; varier aussi la grammaire travaillée.
 - Phrases et questions utilisent le thème quand c'est naturel.
 - Russe naturel et correct, avec **ё** quand il le faut. Tutoiement dans les questions. Réponses modèles au masculin (Rafael est un homme).
 - Explications en **français**, simples, concrètes, adaptées au niveau.
-- **Accent tonique** : uniquement dans les champs `base` (mot à mot) et `ru` des listes de vocabulaire (`vocabulaire` du niveau et des questions). On le marque par une apostrophe juste après la voyelle accentuée : `соба'ка`, `говори'ть`. Pas d'apostrophe pour un mot d'une seule syllabe, ni sur ё. Partout ailleurs, pas d'apostrophe dans le russe.
+- **Accent tonique** : uniquement dans les champs `base` (mot à mot, trous et cas), `verbe` et `formes` (conjugaison) et `ru` des listes de vocabulaire (`vocabulaire` du niveau et des questions). On le marque par une apostrophe juste après la voyelle accentuée : `соба'ка`, `говори'ть`. Pas d'apostrophe pour un mot d'une seule syllabe, ni sur ё. Partout ailleurs, pas d'apostrophe dans le russe.
 - Vocabulaire : ne pas reprendre les mots des 30 derniers jours du même niveau (`python3 outils/valider.py --deja-vus`). Pas de doublon dans un niveau.
 - Image : la scène du jour est imposée (`python3 outils/valider.py --scene`). La description modèle ne parle que de ce qui est dans la description de la scène.
 
@@ -46,6 +57,25 @@ Chaque **niveau** :
 ```json
 {
  "theme": "thème du jour en français, 2 à 4 mots",
+ "bases": {
+  "conjugaison": [
+   {"verbe": "infinitif avec accent, ex. писа'ть", "fr": "traduction", "type": "groupe en quelques mots, ex. 1re conjugaison · с → ш",
+    "formes": ["пишу'", "пи'шешь", "пи'шет", "пи'шем", "пи'шете", "пи'шут"],
+    "remarque": "comment se forme ce présent et le piège à retenir, 1 à 3 phrases",
+    "exemple": {"ru": "phrase courte au présent, sans apostrophe", "fr": "traduction"}}
+  ],
+  "trous": {
+   "titre": "titre court en français",
+   "texte": "texte russe sans apostrophe, avec {1} … {6} à la place des mots à trouver",
+   "fr": "traduction du texte complet",
+   "trous": [{"base": "forme du dictionnaire avec accent, ex. кабине'т ou ру'сский язы'к", "indice": "indice court, ex. après в : où ?", "reponse": "la bonne forme, sans apostrophe", "pourquoi": "la règle en une phrase"}]
+  },
+  "cas": [
+   {"cas": "nominatif | genitif | datif | accusatif | instrumental | prepositionnel", "fr": "phrase à traduire", "ru": "traduction de référence",
+    "cle": "mot ou groupe au cas travaillé, tel qu'il est écrit dans ru", "base": "sa forme du dictionnaire avec accent",
+    "pourquoi": "pourquoi ce cas ici, en une phrase", "regle": "les terminaisons à retenir pour ce cas"}
+  ]
+ },
  "phrases": [
   {
    "sens": "fr-ru",
@@ -82,6 +112,7 @@ Chaque **niveau** :
 
 Quantités par niveau :
 
+- `bases` : **3** verbes, **1** texte à **6** trous, **6** phrases de cas (une par cas, dans l'ordre).
 - `phrases` : **5**, dans l'ordre : 3 `"fr-ru"` (on traduit le français en russe) puis 2 `"ru-fr"` (on traduit le russe en français ; `ru` est la phrase à traduire, `fr` la référence). Pour chaque phrase : 1 à 3 variantes, le mot à mot de **toute** la phrase russe (2 à 16 entrées, dans l'ordre), 1 à 3 points à retenir avec 1 ou 2 exemples chacun, une astuce.
 - `image.modele` : 3 à 4 phrases en A1, 4 à 6 en A2, 6 à 10 en B1 (en B1, finir par ce qui s'est passé avant ou ce qui va se passer ensuite).
 - `questions` : **3**, chacune avec 3 réponses (une courte et simple, une plus développée, une avec un autre point de vue), 2 à 4 tournures, 4 à 6 mots, 2 ou 3 conseils.

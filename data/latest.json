@@ -5,6 +5,163 @@
  "niveaux": {
   "A1": {
    "theme": "Le petit-déjeuner",
+   "bases": {
+    "conjugaison": [
+     {
+      "verbe": "за'втракать",
+      "fr": "prendre le petit-déjeuner",
+      "type": "1re conjugaison · régulier",
+      "formes": [
+       "за'втракаю",
+       "за'втракаешь",
+       "за'втракает",
+       "за'втракаем",
+       "за'втракаете",
+       "за'втракают"
+      ],
+      "remarque": "Verbe régulier de la 1re conjugaison : on enlève -ть (завтрака-) et on ajoute -ю, -ешь, -ет, -ем, -ете, -ют. L'accent ne bouge pas : toujours sur за.",
+      "exemple": {
+       "ru": "Мы завтракаем в восемь часов.",
+       "fr": "Nous prenons le petit-déjeuner à huit heures."
+      }
+     },
+     {
+      "verbe": "говори'ть",
+      "fr": "parler",
+      "type": "2e conjugaison · régulier",
+      "formes": [
+       "говорю'",
+       "говори'шь",
+       "говори'т",
+       "говори'м",
+       "говори'те",
+       "говоря'т"
+      ],
+      "remarque": "2e conjugaison, celle de la plupart des verbes en -ить : on enlève -ить (говор-) et on ajoute -ю, -ишь, -ит, -им, -ите, -ят. L'accent reste sur la terminaison.",
+      "exemple": {
+       "ru": "Утром мы мало говорим.",
+       "fr": "Le matin, nous parlons peu."
+      }
+     },
+     {
+      "verbe": "пить",
+      "fr": "boire",
+      "type": "irrégulier",
+      "formes": [
+       "пью",
+       "пьёшь",
+       "пьёт",
+       "пьём",
+       "пьёте",
+       "пьют"
+      ],
+      "remarque": "Verbe irrégulier : le radical devient пь-, avec les terminaisons de la 1re conjugaison accentuées (-ю, -ёшь, -ёт, -ём, -ёте, -ют). Même modèle pour лить (verser) et шить (coudre).",
+      "exemple": {
+       "ru": "Дети пьют молоко.",
+       "fr": "Les enfants boivent du lait."
+      }
+     }
+    ],
+    "trous": {
+     "titre": "Mon petit-déjeuner",
+     "texte": "Утром я {1} на {2}. Я ем {3} и пью {4}. Моя сестра {5} кофе с молоком. Потом мы {6} по-русски.",
+     "fr": "Le matin, je prends le petit-déjeuner dans la cuisine. Je mange de la kacha et je bois du thé. Ma sœur boit du café au lait. Ensuite, nous parlons russe.",
+     "trous": [
+      {
+       "base": "за'втракать",
+       "indice": "verbe, avec я",
+       "reponse": "завтракаю",
+       "pourquoi": "1re conjugaison : avec я, la terminaison est -ю."
+      },
+      {
+       "base": "ку'хня",
+       "indice": "après на : où ?",
+       "reponse": "кухне",
+       "pourquoi": "На + lieu où l'on est demande le prépositionnel : -я devient -е."
+      },
+      {
+       "base": "ка'ша",
+       "indice": "ce que je mange",
+       "reponse": "кашу",
+       "pourquoi": "Complément direct de ем, donc accusatif : les féminins en -а prennent -у."
+      },
+      {
+       "base": "чай",
+       "indice": "ce que je bois",
+       "reponse": "чай",
+       "pourquoi": "Accusatif d'un masculin inanimé : la forme ne change pas."
+      },
+      {
+       "base": "пить",
+       "indice": "verbe, avec она",
+       "reponse": "пьёт",
+       "pourquoi": "Пить est irrégulier : пью, пьёшь, пьёт…"
+      },
+      {
+       "base": "говори'ть",
+       "indice": "verbe, avec мы",
+       "reponse": "говорим",
+       "pourquoi": "2e conjugaison : avec мы, la terminaison est -им."
+      }
+     ]
+    },
+    "cas": [
+     {
+      "cas": "nominatif",
+      "fr": "Mon frère prend son petit-déjeuner.",
+      "ru": "Мой брат завтракает.",
+      "cle": "брат",
+      "base": "брат",
+      "pourquoi": "Брат est le sujet : c'est lui qui fait l'action.",
+      "regle": "Le nominatif, c'est la forme du dictionnaire : le mot ne change pas."
+     },
+     {
+      "cas": "genitif",
+      "fr": "Je n'ai pas de lait.",
+      "ru": "У меня нет молока.",
+      "cle": "молока",
+      "base": "молоко'",
+      "pourquoi": "Нет (il n'y a pas) est toujours suivi du génitif.",
+      "regle": "Neutre en -о → -а ; masculin → -а ; féminin en -а → -ы (ou -и)."
+     },
+     {
+      "cas": "datif",
+      "fr": "Maman prépare le petit-déjeuner pour mon frère.",
+      "ru": "Мама готовит брату завтрак.",
+      "cle": "брату",
+      "base": "брат",
+      "pourquoi": "Le frère reçoit le petit-déjeuner : c'est le destinataire, donc le datif.",
+      "regle": "Masculin → -у ; féminin en -а → -е."
+     },
+     {
+      "cas": "accusatif",
+      "fr": "Je bois de l'eau.",
+      "ru": "Я пью воду.",
+      "cle": "воду",
+      "base": "вода'",
+      "pourquoi": "Вода est le complément direct de пью.",
+      "regle": "Féminin en -а → -у ; masculin inanimé et neutre : pas de changement."
+     },
+     {
+      "cas": "instrumental",
+      "fr": "Je bois du thé au citron.",
+      "ru": "Я пью чай с лимоном.",
+      "cle": "лимоном",
+      "base": "лимо'н",
+      "pourquoi": "С (avec) demande l'instrumental.",
+      "regle": "Masculin → -ом ; féminin en -а → -ой."
+     },
+     {
+      "cas": "prepositionnel",
+      "fr": "Le pain est sur la table.",
+      "ru": "Хлеб лежит на столе.",
+      "cle": "столе",
+      "base": "стол",
+      "pourquoi": "На + endroit où se trouve quelque chose : prépositionnel.",
+      "regle": "Presque tous les mots prennent -е : стол → на столе, кухня → на кухне."
+     }
+    ]
+   },
    "phrases": [
     {
      "sens": "fr-ru",
@@ -602,6 +759,163 @@
   },
   "A2": {
    "theme": "Chez le médecin",
+   "bases": {
+    "conjugaison": [
+     {
+      "verbe": "писа'ть",
+      "fr": "écrire",
+      "type": "1re conjugaison · с → ш",
+      "formes": [
+       "пишу'",
+       "пи'шешь",
+       "пи'шет",
+       "пи'шем",
+       "пи'шете",
+       "пи'шут"
+      ],
+      "remarque": "1re conjugaison avec alternance : le с du radical devient ш à toutes les personnes (пиш-). L'accent est sur la terminaison avec я (пишу), puis recule sur le radical pour toutes les autres formes.",
+      "exemple": {
+       "ru": "Врач пишет рецепт.",
+       "fr": "Le médecin écrit une ordonnance."
+      }
+     },
+     {
+      "verbe": "боле'ть",
+      "fr": "être malade",
+      "type": "1re conjugaison · régulier",
+      "formes": [
+       "боле'ю",
+       "боле'ешь",
+       "боле'ет",
+       "боле'ем",
+       "боле'ете",
+       "боле'ют"
+      ],
+      "remarque": "1re conjugaison régulière : боле- + -ю, -ешь, -ет… Attention : « j'ai mal à la tête » se dit у меня болит голова ; c'est un autre verbe болеть (faire mal), qui n'existe qu'à la 3e personne : болит, болят.",
+      "exemple": {
+       "ru": "Мой брат часто болеет зимой.",
+       "fr": "Mon frère est souvent malade en hiver."
+      }
+     },
+     {
+      "verbe": "мочь",
+      "fr": "pouvoir",
+      "type": "irrégulier",
+      "formes": [
+       "могу'",
+       "мо'жешь",
+       "мо'жет",
+       "мо'жем",
+       "мо'жете",
+       "мо'гут"
+      ],
+      "remarque": "Verbe irrégulier : г avec я et они (могу, могут), ж avec les autres personnes (можешь, может…). Il est presque toujours suivi d'un infinitif : я не могу спать.",
+      "exemple": {
+       "ru": "Вы можете прийти завтра?",
+       "fr": "Pouvez-vous venir demain ?"
+      }
+     }
+    ],
+    "trous": {
+     "titre": "Chez le médecin",
+     "texte": "Сегодня я иду к {1}, потому что у меня болит горло, но {2} нет. В {3} врач спрашивает, сколько дней я {4}. Потом он {5} рецепт и говорит: «Пейте чай с {6}».",
+     "fr": "Aujourd'hui, je vais chez le médecin parce que j'ai mal à la gorge, mais je n'ai pas de fièvre. Dans le cabinet, le médecin demande depuis combien de jours je suis malade. Ensuite, il écrit une ordonnance et dit : « Buvez du thé avec du miel. »",
+     "trous": [
+      {
+       "base": "врач",
+       "indice": "après к : chez qui on va",
+       "reponse": "врачу",
+       "pourquoi": "К + datif ; masculin en consonne → -у."
+      },
+      {
+       "base": "температу'ра",
+       "indice": "après нет",
+       "reponse": "температуры",
+       "pourquoi": "Нет + génitif ; féminin en -а → -ы."
+      },
+      {
+       "base": "кабине'т",
+       "indice": "après в : où ?",
+       "reponse": "кабинете",
+       "pourquoi": "В + lieu où l'on est → prépositionnel, -е."
+      },
+      {
+       "base": "боле'ть",
+       "indice": "verbe, avec я",
+       "reponse": "болею",
+       "pourquoi": "Болеть (être malade) : 1re conjugaison, боле- + -ю. Le présent russe sert aussi pour « depuis combien de temps »."
+      },
+      {
+       "base": "писа'ть",
+       "indice": "verbe, avec он",
+       "reponse": "пишет",
+       "pourquoi": "Писать : с devient ш à toutes les personnes ; avec он, -ет."
+      },
+      {
+       "base": "мёд",
+       "indice": "après с : avec quoi ?",
+       "reponse": "мёдом",
+       "pourquoi": "С (avec) + instrumental ; masculin → -ом."
+      }
+     ]
+    },
+    "cas": [
+     {
+      "cas": "nominatif",
+      "fr": "Les médecins travaillent jusqu'à six heures.",
+      "ru": "Врачи работают до шести часов.",
+      "cle": "Врачи",
+      "base": "врач",
+      "pourquoi": "Врачи est le sujet de работают, au pluriel.",
+      "regle": "Pluriel : -ы en général, mais -и après к, г, х, ж, ш, ч, щ (врачи, книги)."
+     },
+     {
+      "cas": "genitif",
+      "fr": "Le médecin m'a donné deux comprimés.",
+      "ru": "Врач дал мне две таблетки.",
+      "cle": "таблетки",
+      "base": "табле'тка",
+      "pourquoi": "Après два / две, три, четыре, on met le génitif singulier.",
+      "regle": "Féminin en -а → -ы, ou -и après к, г, х, ж, ш, ч, щ."
+     },
+     {
+      "cas": "datif",
+      "fr": "Ma grand-mère a quatre-vingts ans.",
+      "ru": "Бабушке восемьдесят лет.",
+      "cle": "Бабушке",
+      "base": "ба'бушка",
+      "pourquoi": "Pour dire l'âge, la personne se met au datif : мне двадцать лет.",
+      "regle": "Féminin en -а → -е ; masculin → -у."
+     },
+     {
+      "cas": "accusatif",
+      "fr": "J'attends le médecin.",
+      "ru": "Я жду врача.",
+      "cle": "врача",
+      "base": "врач",
+      "pourquoi": "Врач est le complément direct de жду, et c'est une personne.",
+      "regle": "Masculin animé (personne, animal) : l'accusatif prend la forme du génitif, -а. Masculin inanimé : pas de changement."
+     },
+     {
+      "cas": "instrumental",
+      "fr": "Elle va à la pharmacie avec sa mère.",
+      "ru": "Она идёт в аптеку с мамой.",
+      "cle": "мамой",
+      "base": "ма'ма",
+      "pourquoi": "С (avec) + instrumental.",
+      "regle": "Féminin en -а → -ой ; masculin → -ом."
+     },
+     {
+      "cas": "prepositionnel",
+      "fr": "Hier, j'étais à l'hôpital.",
+      "ru": "Вчера я был в больнице.",
+      "cle": "больнице",
+      "base": "больни'ца",
+      "pourquoi": "В + lieu où l'on est → prépositionnel.",
+      "regle": "Terminaison -е pour la plupart des mots ; -и pour les féminins en -ь et les mots en -ия."
+     }
+    ]
+   },
    "phrases": [
     {
      "sens": "fr-ru",
@@ -1319,6 +1633,163 @@
   },
   "B1": {
    "theme": "Apprendre une langue",
+   "bases": {
+    "conjugaison": [
+     {
+      "verbe": "занима'ться",
+      "fr": "étudier, pratiquer",
+      "type": "pronominal (-ся)",
+      "formes": [
+       "занима'юсь",
+       "занима'ешься",
+       "занима'ется",
+       "занима'емся",
+       "занима'етесь",
+       "занима'ются"
+      ],
+      "remarque": "Verbe pronominal de la 1re conjugaison : on conjugue занимать (занимаю, занимаешь…), puis on ajoute -ся après une consonne et -сь après une voyelle. Il se construit avec l'instrumental : заниматься русским языком, спортом.",
+      "exemple": {
+       "ru": "Я занимаюсь русским каждый день.",
+       "fr": "J'étudie le russe tous les jours."
+      }
+     },
+     {
+      "verbe": "преподава'ть",
+      "fr": "enseigner",
+      "type": "verbe en -авать",
+      "formes": [
+       "преподаю'",
+       "преподаёшь",
+       "преподаёт",
+       "преподаём",
+       "преподаёте",
+       "преподаю'т"
+      ],
+      "remarque": "Les verbes en -авать (давать, вставать, узнавать, преподавать) perdent -ва- au présent : преподаю, et non « преподаваю ». Les terminaisons sont accentuées : -ю, -ёшь, -ёт…",
+      "exemple": {
+       "ru": "Она преподаёт русский в университете.",
+       "fr": "Elle enseigne le russe à l'université."
+      }
+     },
+     {
+      "verbe": "сове'товать",
+      "fr": "conseiller",
+      "type": "verbe en -овать",
+      "formes": [
+       "сове'тую",
+       "сове'туешь",
+       "сове'тует",
+       "сове'туем",
+       "сове'туете",
+       "сове'туют"
+      ],
+      "remarque": "Les verbes en -овать / -евать remplacent -ова- par -у- au présent : советовать → советую. La personne conseillée se met au datif : советую тебе.",
+      "exemple": {
+       "ru": "Что ты мне советуешь читать?",
+       "fr": "Que me conseilles-tu de lire ?"
+      }
+     }
+    ],
+    "trous": {
+     "titre": "Mes progrès en russe",
+     "texte": "Я уже два года занимаюсь {1}. Каждый вечер я читаю статьи о {2} и смотрю много {3}. Моя преподавательница советует мне не бояться {4}: по её словам, ошибки помогают {5} лучше запоминать правила. Благодаря {6} я стал понимать гораздо больше.",
+     "fr": "Cela fait déjà deux ans que j'étudie le russe. Chaque soir, je lis des articles sur l'histoire de la Russie et je regarde beaucoup de films russes. Ma professeure me conseille de ne pas avoir peur des erreurs : selon elle, les erreurs aident les étudiants à mieux retenir les règles. Grâce à ces exercices, j'ai commencé à comprendre beaucoup plus.",
+     "trous": [
+      {
+       "base": "ру'сский язы'к",
+       "indice": "après заниматься",
+       "reponse": "русским языком",
+       "pourquoi": "Заниматься + instrumental ; adjectif masculin -им, nom -ом."
+      },
+      {
+       "base": "росси'йская исто'рия",
+       "indice": "après о : au sujet de quoi ?",
+       "reponse": "российской истории",
+       "pourquoi": "О + prépositionnel ; adjectif féminin -ой, nom en -ия → -ии."
+      },
+      {
+       "base": "ру'сские фи'льмы",
+       "indice": "après много",
+       "reponse": "русских фильмов",
+       "pourquoi": "Много + génitif pluriel ; adjectif -их, nom masculin -ов."
+      },
+      {
+       "base": "оши'бки",
+       "indice": "après бояться",
+       "reponse": "ошибок",
+       "pourquoi": "Бояться + génitif ; ошибки → ошибок : génitif pluriel sans terminaison, avec un о qui apparaît."
+      },
+      {
+       "base": "студе'нты",
+       "indice": "помогать : à qui ?",
+       "reponse": "студентам",
+       "pourquoi": "Помогать + datif ; pluriel -ам."
+      },
+      {
+       "base": "э'ти упражне'ния",
+       "indice": "après благодаря",
+       "reponse": "этим упражнениям",
+       "pourquoi": "Благодаря + datif ; этим, et -ям pour les neutres en -ие."
+      }
+     ]
+    },
+    "cas": [
+     {
+      "cas": "nominatif",
+      "fr": "Les langues étrangères ouvrent beaucoup de portes.",
+      "ru": "Иностранные языки открывают много дверей.",
+      "cle": "Иностранные языки",
+      "base": "иностра'нный язы'к",
+      "pourquoi": "C'est le sujet de открывают ; adjectif et nom s'accordent au pluriel.",
+      "regle": "Pluriel : adjectif -ые (-ие après к, г, х, ж, ш, ч, щ), nom -ы / -и."
+     },
+     {
+      "cas": "genitif",
+      "fr": "Il n'y avait aucun bon dictionnaire à la bibliothèque.",
+      "ru": "В библиотеке не было ни одного хорошего словаря.",
+      "cle": "хорошего словаря",
+      "base": "хоро'ший слова'рь",
+      "pourquoi": "Не было (il n'y avait pas) et ни одного demandent le génitif.",
+      "regle": "Masculin : adjectif -ого / -его, nom -а (-я pour les noms en -ь)."
+     },
+     {
+      "cas": "datif",
+      "fr": "J'ai écrit un message à mon nouveau professeur.",
+      "ru": "Я написал сообщение моему новому преподавателю.",
+      "cle": "моему новому преподавателю",
+      "base": "мой но'вый преподава'тель",
+      "pourquoi": "Le professeur reçoit le message : c'est le destinataire.",
+      "regle": "Masculin : possessif -ему, adjectif -ому, nom -у (-ю pour les noms en -ь)."
+     },
+     {
+      "cas": "accusatif",
+      "fr": "Je connais une étudiante russe qui parle cinq langues.",
+      "ru": "Я знаю одну русскую студентку, которая говорит на пяти языках.",
+      "cle": "русскую студентку",
+      "base": "ру'сская студе'нтка",
+      "pourquoi": "C'est le complément direct de знаю.",
+      "regle": "Féminin : adjectif -ую, nom -у. Pour un masculin animé, on prendrait la forme du génitif."
+     },
+     {
+      "cas": "instrumental",
+      "fr": "Je suis content de mes progrès.",
+      "ru": "Я доволен своими успехами.",
+      "cle": "своими успехами",
+      "base": "свой успе'х",
+      "pourquoi": "Доволен (content de) se construit avec l'instrumental.",
+      "regle": "Pluriel : adjectif et possessif -ими / -ыми, nom -ами / -ями."
+     },
+     {
+      "cas": "prepositionnel",
+      "fr": "Nous avons parlé des différences entre le russe et le français.",
+      "ru": "Мы говорили о различиях между русским и французским языками.",
+      "cle": "различиях",
+      "base": "разли'чие",
+      "pourquoi": "О (au sujet de) demande le prépositionnel.",
+      "regle": "Pluriel : -ах / -ях. Au passage, между demande l'instrumental : между русским и французским языками."
+     }
+    ]
+   },
    "phrases": [
     {
      "sens": "fr-ru",

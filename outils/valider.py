@@ -5,7 +5,8 @@ Utilisation :
   python3 outils/valider.py            vérifie data/latest.json, l'archive dans data/archive/<date>.json
                                        et supprime les archives de plus de 30 jours
   python3 outils/valider.py --scene    affiche la scène du jour (id, titre, description)
-  python3 outils/valider.py --deja-vus affiche, par niveau, le vocabulaire des 30 derniers jours
+  python3 outils/valider.py --deja-vus affiche, par niveau, le vocabulaire et les verbes à conjuguer
+                                       des 30 derniers jours
   python3 outils/valider.py --any-date vérifie sans exiger que la date soit celle d'aujourd'hui
   python3 outils/valider.py --sans-archive vérifie sans toucher aux archives (utilisé par la publication)
 
@@ -25,6 +26,8 @@ LATEST = DATA / "latest.json"
 ARCHIVE = DATA / "archive"
 SCENES = DATA / "scenes.json"
 LEVELS = ("A1", "A2", "B1")
+CASES = ("nominatif", "genitif", "datif", "accusatif", "instrumental", "prepositionnel")
+HOLE = re.compile(r"\{(\d+)\}")
 KEEP_DAYS = 30
 CYR = re.compile(r"[А-Яа-яЁё]")
 LAT = re.compile(r"[A-Za-z]")
@@ -93,12 +96,73 @@ class Check:
         return [x for x in v if isinstance(x, (dict, str))]
 
 
+def check_bases(c, L, n):
+    w = f"{L} bases"
+    b = n.get("bases")
+    if not isinstance(b, dict):
+        c.err(w, "« bases » manquant")
+        return
+    verbs = set()
+    for i, v in enumerate(c.items(b, "conjugaison", w + " conjugaison", 3, 3), 1):
+        vw = f"{w} verbe {i}"
+        if not isinstance(v, dict):
+            c.err(vw, "doit être un objet"); continue
+        k = plain(c.text(v, "verbe", vw, ru=True, apostrophe=True)).lower()
+        if k in verbs:
+            c.err(vw, f"verbe en double : {k!r}")
+        verbs.add(k)
+        c.text(v, "fr", vw, ru=False); c.text(v, "type", vw); c.text(v, "remarque", vw)
+        for f in c.items(v, "formes", vw + " formes", 6, 6):
+            if not isinstance(f, str) or not CYR.search(f):
+                c.err(vw, f"forme vide ou pas en russe : {f!r}")
+            elif not STRESS_OK.match(f):
+                c.err(vw, f"forme : l'apostrophe d'accent doit suivre une voyelle : {f!r}")
+        ex = v.get("exemple")
+        if not isinstance(ex, dict):
+            c.err(vw, "« exemple » manquant")
+        else:
+            c.text(ex, "ru", vw + " exemple", ru=True); c.text(ex, "fr", vw + " exemple", ru=False)
+    t = b.get("trous")
+    tw = w + " texte à trous"
+    if not isinstance(t, dict):
+        c.err(tw, "manquant")
+    else:
+        c.text(t, "titre", tw)
+        texte = c.text(t, "texte", tw, ru=True)
+        c.text(t, "fr", tw, ru=False)
+        holes = c.items(t, "trous", tw, 6, 6)
+        nums = [int(x) for x in HOLE.findall(texte)]
+        if nums != list(range(1, len(holes) + 1)):
+            c.err(tw, f"le texte doit contenir {{1}} à {{{len(holes)}}}, une fois chacun et dans l'ordre (trouvé {nums})")
+        for i, h in enumerate(holes, 1):
+            hw = f"{tw} trou {i}"
+            if not isinstance(h, dict):
+                c.err(hw, "doit être un objet"); continue
+            c.text(h, "base", hw, ru=True, apostrophe=True); c.text(h, "indice", hw)
+            c.text(h, "reponse", hw, ru=True); c.text(h, "pourquoi", hw)
+    cases = c.items(b, "cas", w + " cas", 6, 6)
+    got = [x.get("cas") for x in cases if isinstance(x, dict)]
+    if got != list(CASES):
+        c.err(w + " cas", f"les 6 phrases doivent suivre l'ordre {list(CASES)} (trouvé {got})")
+    for x in cases:
+        if not isinstance(x, dict):
+            continue
+        xw = f"{w} cas {x.get('cas')}"
+        c.text(x, "fr", xw, ru=False)
+        ru = c.text(x, "ru", xw, ru=True)
+        cle = c.text(x, "cle", xw, ru=True)
+        if cle and ru and cle not in ru:
+            c.err(xw, f"« cle » doit apparaître tel quel dans la phrase russe : {cle!r}")
+        c.text(x, "base", xw, ru=True, apostrophe=True); c.text(x, "pourquoi", xw); c.text(x, "regle", xw)
+
+
 def check_level(c, L, n, scene_id):
     w = L
     if not isinstance(n, dict):
         c.err(w, "niveau manquant")
         return
     c.text(n, "theme", w)
+    check_bases(c, L, n)
     phrases = c.items(n, "phrases", w, 5, 5)
     sens = [p.get("sens") for p in phrases if isinstance(p, dict)]
     if sens != ["fr-ru"] * 3 + ["ru-fr"] * 2:
@@ -217,6 +281,7 @@ def main(argv):
         return 0
     if "--deja-vus" in argv:
         out = {L: [] for L in LEVELS}
+        out["verbes"] = {L: [] for L in LEVELS}
         for dday, p in archived_days():
             if (today - dday).days > KEEP_DAYS:
                 continue
@@ -229,6 +294,10 @@ def main(argv):
                     w = plain(str(v.get("ru", ""))).strip()
                     if w and w not in out[L]:
                         out[L].append(w)
+                for v in ((d.get("niveaux", {}).get(L, {}) or {}).get("bases", {}) or {}).get("conjugaison", []) or []:
+                    w = plain(str(v.get("verbe", ""))).strip()
+                    if w and w not in out["verbes"][L]:
+                        out["verbes"][L].append(w)
         print(json.dumps(out, ensure_ascii=False, indent=1))
         return 0
     return validate(any_date="--any-date" in argv, archive="--sans-archive" not in argv)
