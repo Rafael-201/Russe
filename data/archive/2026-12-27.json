@@ -1,0 +1,2531 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T05:00:18Z",
+ "auteur": "Claude",
+ "niveaux": {
+  "A1": {
+   "theme": "Les études",
+   "bases": {
+    "conjugaison": [
+     {
+      "verbe": "понима'ть",
+      "fr": "comprendre",
+      "type": "1re conjugaison · régulier en -ать",
+      "formes": [
+       "понима'ю",
+       "понима'ешь",
+       "понима'ет",
+       "понима'ем",
+       "понима'ете",
+       "понима'ют"
+      ],
+      "remarque": "On enlève -ть et on ajoute -ю, -ешь, -ет, -ем, -ете, -ют. L'accent reste sur le а du radical à toutes les formes.",
+      "exemple": {
+       "ru": "Я не понимаю это слово.",
+       "fr": "Je ne comprends pas ce mot."
+      }
+     },
+     {
+      "verbe": "учи'ть",
+      "fr": "apprendre (des mots, une leçon)",
+      "type": "2e conjugaison · accent mobile",
+      "formes": [
+       "учу'",
+       "у'чишь",
+       "у'чит",
+       "у'чим",
+       "у'чите",
+       "у'чат"
+      ],
+      "remarque": "On enlève -ить et on ajoute -у, -ишь, -ит, -им, -ите, -ат : après ч, on écrit у et а, jamais ю ni я. L'accent est sur la fin avec я (учу), puis il recule sur le radical à toutes les autres formes.",
+      "exemple": {
+       "ru": "Мы учим новые слова.",
+       "fr": "Nous apprenons de nouveaux mots."
+      }
+     },
+     {
+      "verbe": "идти'",
+      "fr": "aller (à pied, maintenant)",
+      "type": "irrégulier · radical ид-, terminaisons accentuées",
+      "formes": [
+       "иду'",
+       "идёшь",
+       "идёт",
+       "идём",
+       "идёте",
+       "иду'т"
+      ],
+      "remarque": "Le radical devient ид- : иду, идёшь… Les terminaisons sont toujours accentuées, d'où le ё (идёшь, идёт, идём). Идти = aller à pied, vers un endroit précis, en ce moment.",
+      "exemple": {
+       "ru": "Я иду в университет.",
+       "fr": "Je vais à l'université."
+      }
+     }
+    ],
+    "trous": {
+     "titre": "Ma journée d'étudiant",
+     "texte": "Я студент. Утром я {1} в {2}. На {3} мы {4} текст. Потом я пишу новые слова в {5} и {6} их.",
+     "fr": "Je suis étudiant. Le matin, je vais à l'université. En cours, nous lisons un texte. Ensuite, j'écris les nouveaux mots dans mon cahier et je les apprends.",
+     "trous": [
+      {
+       "base": "идти'",
+       "indice": "я … (présent)",
+       "reponse": "иду",
+       "pourquoi": "Идти avec я : иду (terminaison -у accentuée)."
+      },
+      {
+       "base": "университе'т",
+       "indice": "après в : où va-t-on ?",
+       "reponse": "университет",
+       "pourquoi": "Direction (куда ?) : в + accusatif ; un nom masculin de chose ne change pas à l'accusatif."
+      },
+      {
+       "base": "уро'к",
+       "indice": "après на : où ?",
+       "reponse": "уроке",
+       "pourquoi": "Lieu (где ?) : на + prépositionnel, terminaison -е ; on dit на уроке."
+      },
+      {
+       "base": "чита'ть",
+       "indice": "мы … (présent)",
+       "reponse": "читаем",
+       "pourquoi": "1re conjugaison : мы + -ем (читаем)."
+      },
+      {
+       "base": "тетра'дь",
+       "indice": "après в : où ?",
+       "reponse": "тетради",
+       "pourquoi": "Prépositionnel : les noms féminins en -ь prennent -и (в тетради)."
+      },
+      {
+       "base": "учи'ть",
+       "indice": "я … (présent)",
+       "reponse": "учу",
+       "pourquoi": "Учить avec я : учу (après ч, on écrit у)."
+      }
+     ]
+    },
+    "cas": [
+     {
+      "cas": "nominatif",
+      "fr": "Voici mon cahier.",
+      "ru": "Вот моя тетрадь.",
+      "cle": "тетрадь",
+      "base": "тетра'дь",
+      "pourquoi": "Après вот (voici), on présente une chose : nominatif.",
+      "regle": "Nominatif singulier = forme du dictionnaire : masculin en consonne, féminin en -а/-я ou -ь, neutre en -о/-е."
+     },
+     {
+      "cas": "genitif",
+      "fr": "Je n'ai pas de dictionnaire.",
+      "ru": "У меня нет словаря.",
+      "cle": "словаря",
+      "base": "слова'рь",
+      "pourquoi": "Après нет (il n'y a pas), ce qui manque se met au génitif.",
+      "regle": "Génitif singulier : masculin et neutre -а/-я (словарь → словаря), féminin -ы/-и."
+     },
+     {
+      "cas": "datif",
+      "fr": "J'aide mon ami.",
+      "ru": "Я помогаю другу.",
+      "cle": "другу",
+      "base": "друг",
+      "pourquoi": "Помогать (aider) se construit avec le datif : en russe, on aide « à » quelqu'un.",
+      "regle": "Datif singulier : masculin et neutre -у/-ю (другу), féminin -е (маме)."
+     },
+     {
+      "cas": "accusatif",
+      "fr": "Je lis un livre.",
+      "ru": "Я читаю книгу.",
+      "cle": "книгу",
+      "base": "кни'га",
+      "pourquoi": "Книга est le complément d'objet direct de читать : accusatif.",
+      "regle": "Accusatif singulier : féminin -а → -у, -я → -ю ; masculin de chose et neutre ne changent pas."
+     },
+     {
+      "cas": "instrumental",
+      "fr": "J'écris avec un stylo.",
+      "ru": "Я пишу ручкой.",
+      "cle": "ручкой",
+      "base": "ру'чка",
+      "pourquoi": "L'outil avec lequel on fait l'action se met à l'instrumental, sans préposition.",
+      "regle": "Instrumental singulier : féminin -ой/-ей (ручкой), masculin et neutre -ом/-ем (карандашом)."
+     },
+     {
+      "cas": "prepositionnel",
+      "fr": "Je fais mes études à l'université.",
+      "ru": "Я учусь в университете.",
+      "cle": "университете",
+      "base": "университе'т",
+      "pourquoi": "В + prépositionnel indique le lieu où l'on est (где ?).",
+      "regle": "Prépositionnel singulier : en général -е (в университете, в школе) ; féminins en -ь → -и (в тетради)."
+     }
+    ]
+   },
+   "phrases": [
+    {
+     "sens": "fr-ru",
+     "fr": "Je fais mes études à Genève.",
+     "ru": "Я учусь в Женеве.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "Я студент, учусь в Женеве.",
+        "nuance": "On précise d'abord son statut : « je suis étudiant »."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Я",
+        "base": "я",
+        "forme": "pronom personnel, nominatif",
+        "pourquoi": "Sujet de la phrase."
+       },
+       {
+        "ru": "учусь",
+        "base": "учи'ться",
+        "forme": "verbe pronominal, 1re personne du singulier, présent",
+        "pourquoi": "Учиться = faire des études, être élève ou étudiant quelque part."
+       },
+       {
+        "ru": "в",
+        "base": "в",
+        "forme": "préposition",
+        "pourquoi": "В + prépositionnel répond à la question где ? (où ?)."
+       },
+       {
+        "ru": "Женеве",
+        "base": "Жене'ва",
+        "forme": "nom propre féminin, prépositionnel singulier",
+        "pourquoi": "Après в (lieu), le -а final devient -е."
+       }
+      ],
+      "points": [
+       {
+        "titre": "Учиться ou изучать ?",
+        "explication": "Учиться (sans complément d'objet) = être étudiant, suivre des cours quelque part : я учусь в университете. Изучать + accusatif = étudier une matière : я изучаю русский язык.",
+        "exemples": [
+         {
+          "ru": "Я учусь в школе.",
+          "fr": "Je suis à l'école."
+         },
+         {
+          "ru": "Я изучаю историю.",
+          "fr": "J'étudie l'histoire."
+         }
+        ]
+       },
+       {
+        "titre": "Les villes au prépositionnel",
+        "explication": "Pour dire où l'on est, on emploie в + prépositionnel. Les noms en -а prennent -е : Москва → в Москве, Женева → в Женеве.",
+        "exemples": [
+         {
+          "ru": "Я живу в Москве.",
+          "fr": "J'habite à Moscou."
+         }
+        ]
+       }
+      ],
+      "astuce": "Учусь où ? (в Женеве) ; изучаю quoi ? (русский язык)."
+     }
+    },
+    {
+     "sens": "fr-ru",
+     "fr": "Le professeur parle lentement et clairement.",
+     "ru": "Преподаватель говорит медленно и понятно.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "Учитель говорит медленно и понятно.",
+        "nuance": "Учитель : professeur d'école ; преподаватель : enseignant à l'université ou dans un cours pour adultes."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Преподаватель",
+        "base": "преподава'тель",
+        "forme": "nom masculin, nominatif singulier",
+        "pourquoi": "Sujet de la phrase."
+       },
+       {
+        "ru": "говорит",
+        "base": "говори'ть",
+        "forme": "verbe, 3e personne du singulier, présent",
+        "pourquoi": "2e conjugaison : он говорит."
+       },
+       {
+        "ru": "медленно",
+        "base": "ме'дленно",
+        "forme": "adverbe",
+        "pourquoi": "Il dit comment le professeur parle ; formé sur l'adjectif медленный."
+       },
+       {
+        "ru": "и",
+        "base": "и",
+        "forme": "conjonction",
+        "pourquoi": "Relie les deux adverbes."
+       },
+       {
+        "ru": "понятно",
+        "base": "поня'тно",
+        "forme": "adverbe",
+        "pourquoi": "Formé sur l'adjectif понятный (clair, compréhensible)."
+       }
+      ],
+      "points": [
+       {
+        "titre": "Les adverbes en -о",
+        "explication": "Beaucoup d'adverbes se forment en remplaçant la terminaison -ый de l'adjectif par -о : медленный → медленно, быстрый → быстро. Ils ne changent jamais de forme.",
+        "exemples": [
+         {
+          "ru": "Он говорит быстро.",
+          "fr": "Il parle vite."
+         },
+         {
+          "ru": "Ты пишешь красиво.",
+          "fr": "Tu écris joliment."
+         }
+        ]
+       }
+      ],
+      "astuce": "Adjectif en -ый → adverbe en -о : быстрый → быстро."
+     }
+    },
+    {
+     "sens": "fr-ru",
+     "fr": "Le soir, je fais mes devoirs.",
+     "ru": "Вечером я делаю домашнее задание.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "Вечером я делаю уроки.",
+        "nuance": "Plus familier, surtout pour des élèves : делать уроки = faire ses devoirs."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Вечером",
+        "base": "ве'чером",
+        "forme": "adverbe de temps (instrumental de вечер)",
+        "pourquoi": "« Le soir » se dit avec l'instrumental, sans préposition."
+       },
+       {
+        "ru": "я",
+        "base": "я",
+        "forme": "pronom personnel, nominatif",
+        "pourquoi": "Sujet de la phrase."
+       },
+       {
+        "ru": "делаю",
+        "base": "де'лать",
+        "forme": "verbe, 1re personne du singulier, présent",
+        "pourquoi": "1re conjugaison : я делаю."
+       },
+       {
+        "ru": "домашнее",
+        "base": "дома'шний",
+        "forme": "adjectif neutre, accusatif singulier",
+        "pourquoi": "S'accorde avec задание (neutre) ; adjectif en -ний → neutre en -нее."
+       },
+       {
+        "ru": "задание",
+        "base": "зада'ние",
+        "forme": "nom neutre, accusatif singulier",
+        "pourquoi": "Complément d'objet ; au neutre, l'accusatif est identique au nominatif."
+       }
+      ],
+      "points": [
+       {
+        "titre": "Les moments de la journée",
+        "explication": "Утром (le matin), днём (l'après-midi), вечером (le soir), ночью (la nuit) : ce sont des formes de l'instrumental, employées sans préposition.",
+        "exemples": [
+         {
+          "ru": "Утром я пью чай.",
+          "fr": "Le matin, je bois du thé."
+         },
+         {
+          "ru": "Ночью я сплю.",
+          "fr": "La nuit, je dors."
+         }
+        ]
+       },
+       {
+        "titre": "Домашнее задание",
+        "explication": "Mot à mot « tâche de maison ». Le russe dit souvent le singulier là où le français dit « les devoirs ».",
+        "exemples": [
+         {
+          "ru": "Домашнее задание трудное.",
+          "fr": "Les devoirs sont difficiles."
+         }
+        ]
+       }
+      ],
+      "astuce": "Утром, днём, вечером, ночью : quatre mots à apprendre ensemble, sans в."
+     }
+    },
+    {
+     "sens": "ru-fr",
+     "fr": "Mon ami étudie aussi le russe.",
+     "ru": "Мой друг тоже изучает русский язык.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "Мой друг тоже учит русский.",
+        "nuance": "Учить = apprendre, plus courant à l'oral ; on peut dire simplement русский sans язык."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Мой",
+        "base": "мой",
+        "forme": "possessif masculin, nominatif",
+        "pourquoi": "S'accorde avec друг."
+       },
+       {
+        "ru": "друг",
+        "base": "друг",
+        "forme": "nom masculin, nominatif singulier",
+        "pourquoi": "Sujet de la phrase."
+       },
+       {
+        "ru": "тоже",
+        "base": "то'же",
+        "forme": "adverbe",
+        "pourquoi": "« Aussi » : se place juste avant le verbe."
+       },
+       {
+        "ru": "изучает",
+        "base": "изуча'ть",
+        "forme": "verbe, 3e personne du singulier, présent",
+        "pourquoi": "1re conjugaison : он изучает."
+       },
+       {
+        "ru": "русский",
+        "base": "ру'сский",
+        "forme": "adjectif masculin, accusatif singulier",
+        "pourquoi": "S'accorde avec язык ; masculin de chose : accusatif = nominatif."
+       },
+       {
+        "ru": "язык",
+        "base": "язы'к",
+        "forme": "nom masculin, accusatif singulier",
+        "pourquoi": "Complément d'objet direct de изучать."
+       }
+      ],
+      "points": [
+       {
+        "titre": "Тоже",
+        "explication": "Тоже = aussi, quand une autre personne fait la même chose. Il se place généralement juste avant le verbe.",
+        "exemples": [
+         {
+          "ru": "Я тоже студент.",
+          "fr": "Moi aussi, je suis étudiant."
+         }
+        ]
+       },
+       {
+        "titre": "Le nom de la langue",
+        "explication": "Avec изучать, on dit русский язык (ou simplement русский). Avec говорить, on dit по-русски.",
+        "exemples": [
+         {
+          "ru": "Я говорю по-русски.",
+          "fr": "Je parle russe."
+         }
+        ]
+       }
+      ],
+      "astuce": "Изучаю русский язык, mais говорю по-русски."
+     }
+    },
+    {
+     "sens": "ru-fr",
+     "fr": "En cours, nous parlons beaucoup russe.",
+     "ru": "На уроке мы много говорим по-русски.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "На занятии мы много говорим по-русски.",
+        "nuance": "Занятие = séance, cours : mot plus général que урок, courant pour les adultes."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "На",
+        "base": "на",
+        "forme": "préposition",
+        "pourquoi": "На + prépositionnel pour un événement : на уроке, на концерте."
+       },
+       {
+        "ru": "уроке",
+        "base": "уро'к",
+        "forme": "nom masculin, prépositionnel singulier",
+        "pourquoi": "Après на (où ?) : terminaison -е."
+       },
+       {
+        "ru": "мы",
+        "base": "мы",
+        "forme": "pronom personnel, nominatif",
+        "pourquoi": "Sujet de la phrase."
+       },
+       {
+        "ru": "много",
+        "base": "мно'го",
+        "forme": "adverbe",
+        "pourquoi": "Beaucoup."
+       },
+       {
+        "ru": "говорим",
+        "base": "говори'ть",
+        "forme": "verbe, 1re personne du pluriel, présent",
+        "pourquoi": "2e conjugaison : мы говорим."
+       },
+       {
+        "ru": "по-русски",
+        "base": "по-ру'сски",
+        "forme": "adverbe",
+        "pourquoi": "« En russe », avec parler, écrire, comprendre."
+       }
+      ],
+      "points": [
+       {
+        "titre": "На pour les activités",
+        "explication": "On dit на уроке, на работе, на концерте : на s'emploie avec les activités et les événements, в avec les lieux fermés (в классе, в университете).",
+        "exemples": [
+         {
+          "ru": "Я на работе.",
+          "fr": "Je suis au travail."
+         },
+         {
+          "ru": "Он в университете.",
+          "fr": "Il est à l'université."
+         }
+        ]
+       }
+      ],
+      "astuce": "Un cours, un concert, le travail : на ; un bâtiment : в."
+     }
+    }
+   ],
+   "image": {
+    "scene": "parc-hiver",
+    "modele": {
+     "ru": "Это парк зимой, везде лежит снег. Сейчас идёт снег. В парке стоит снеговик в чёрной шляпе, у него нос из морковки. Ребёнок в красном пальто тянет санки.",
+     "fr": "C'est un parc en hiver, il y a de la neige partout. En ce moment, il neige. Dans le parc, il y a un bonhomme de neige avec un chapeau noir, il a un nez en carotte. Un enfant en manteau rouge tire une luge."
+    },
+    "conseils": [
+     "Il neige = идёт снег (mot à mot « la neige va »).",
+     "Pour les vêtements, в + prépositionnel : в чёрной шляпе, в красном пальто (пальто ne change jamais).",
+     "Pour dire ce que quelqu'un a : у него + nominatif (у него нос из морковки)."
+    ]
+   },
+   "questions": [
+    {
+     "ru": "Где ты учишься или работаешь?",
+     "fr": "Où étudies-tu ou travailles-tu ?",
+     "reponses": [
+      {
+       "ru": "Я работаю в Женеве.",
+       "fr": "Je travaille à Genève."
+      },
+      {
+       "ru": "Я работаю в офисе, а вечером дома учу русский язык.",
+       "fr": "Je travaille dans un bureau, et le soir, à la maison, j'apprends le russe."
+      },
+      {
+       "ru": "Сейчас я не работаю, я учусь в университете.",
+       "fr": "En ce moment, je ne travaille pas, je fais des études à l'université."
+      }
+     ],
+     "tournures": [
+      {
+       "ru": "Я работаю в…",
+       "fr": "Je travaille à / dans…",
+       "usage": "В + prépositionnel pour un lieu fermé : в офисе, в банке."
+      },
+      {
+       "ru": "Я учусь в…",
+       "fr": "Je fais mes études à…",
+       "usage": "Учиться + в + prépositionnel : я учусь в университете."
+      },
+      {
+       "ru": "а вечером…",
+       "fr": "et le soir…",
+       "usage": "А relie deux idées un peu différentes ou deux moments."
+      }
+     ],
+     "vocabulaire": [
+      {
+       "ru": "офи'с",
+       "fr": "bureau"
+      },
+      {
+       "ru": "рабо'та",
+       "fr": "travail"
+      },
+      {
+       "ru": "учи'ться",
+       "fr": "faire des études"
+      },
+      {
+       "ru": "шко'ла",
+       "fr": "école"
+      }
+     ],
+     "conseils": [
+      "Учиться se conjugue comme учить + -ся : я учусь, ты учишься.",
+      "Après в, mets le lieu au prépositionnel : в офисе, в школе, в Женеве."
+     ]
+    },
+    {
+     "ru": "Почему ты изучаешь русский язык?",
+     "fr": "Pourquoi étudies-tu le russe ?",
+     "reponses": [
+      {
+       "ru": "Потому что русский язык красивый.",
+       "fr": "Parce que le russe est une belle langue."
+      },
+      {
+       "ru": "Я изучаю русский язык, потому что люблю русскую литературу и хочу читать книги по-русски.",
+       "fr": "J'étudie le russe parce que j'aime la littérature russe et que je veux lire des livres en russe."
+      },
+      {
+       "ru": "Для меня это интересно: русский язык трудный, но очень логичный.",
+       "fr": "Pour moi, c'est intéressant : le russe est difficile, mais très logique."
+      }
+     ],
+     "tournures": [
+      {
+       "ru": "потому что…",
+       "fr": "parce que…",
+       "usage": "Pour répondre à почему ? ; toujours une virgule avant."
+      },
+      {
+       "ru": "Я хочу…",
+       "fr": "Je veux…",
+       "usage": "Pour parler d'un désir ou d'un projet : я хочу говорить по-русски."
+      },
+      {
+       "ru": "Для меня…",
+       "fr": "Pour moi…",
+       "usage": "Для + génitif (меня) pour donner son avis personnel."
+      }
+     ],
+     "vocabulaire": [
+      {
+       "ru": "литерату'ра",
+       "fr": "littérature"
+      },
+      {
+       "ru": "интере'сный",
+       "fr": "intéressant"
+      },
+      {
+       "ru": "тру'дный",
+       "fr": "difficile"
+      },
+      {
+       "ru": "краси'вый",
+       "fr": "beau"
+      },
+      {
+       "ru": "логи'чный",
+       "fr": "logique"
+      }
+     ],
+     "conseils": [
+      "Mets une virgule avant потому что.",
+      "Avec люблю, le complément est à l'accusatif : люблю русскую литературу, русскую музыку."
+     ]
+    },
+    {
+     "ru": "Как ты учишь новые слова?",
+     "fr": "Comment apprends-tu les nouveaux mots ?",
+     "reponses": [
+      {
+       "ru": "Я читаю и повторяю слова каждый день.",
+       "fr": "Je lis et je révise les mots chaque jour."
+      },
+      {
+       "ru": "Я пишу новые слова в тетради, а утром в автобусе я их повторяю.",
+       "fr": "J'écris les nouveaux mots dans un cahier, et le matin, dans le bus, je les révise."
+      },
+      {
+       "ru": "Мне трудно запоминать слова, поэтому я слушаю песни и смотрю фильмы на русском языке.",
+       "fr": "J'ai du mal à retenir les mots, alors j'écoute des chansons et je regarde des films en russe."
+      }
+     ],
+     "tournures": [
+      {
+       "ru": "каждый день",
+       "fr": "chaque jour",
+       "usage": "Sans préposition : каждый день, каждое утро."
+      },
+      {
+       "ru": "Мне трудно…",
+       "fr": "J'ai du mal à…",
+       "usage": "Мне (datif) + трудно ou легко + infinitif."
+      },
+      {
+       "ru": "на русском языке",
+       "fr": "en russe",
+       "usage": "Pour un film, un livre, une chanson : фильм на русском языке."
+      }
+     ],
+     "vocabulaire": [
+      {
+       "ru": "сло'во",
+       "fr": "mot"
+      },
+      {
+       "ru": "повторя'ть",
+       "fr": "répéter, réviser"
+      },
+      {
+       "ru": "запомина'ть",
+       "fr": "retenir, mémoriser"
+      },
+      {
+       "ru": "ка'рточка",
+       "fr": "fiche, carte"
+      },
+      {
+       "ru": "фильм",
+       "fr": "film"
+      }
+     ],
+     "conseils": [
+      "Новые слова est à l'accusatif pluriel : pour les choses, il est identique au nominatif.",
+      "Их (les) se place en général avant le verbe : я их повторяю."
+     ]
+    }
+   ],
+   "vocabulaire": [
+    {
+     "ru": "университе'т",
+     "fr": "université",
+     "ex_ru": "Мой брат учится в университете.",
+     "ex_fr": "Mon frère fait ses études à l'université."
+    },
+    {
+     "ru": "студе'нт",
+     "fr": "étudiant",
+     "ex_ru": "Этот студент хорошо говорит по-русски.",
+     "ex_fr": "Cet étudiant parle bien russe."
+    },
+    {
+     "ru": "уро'к",
+     "fr": "cours, leçon",
+     "ex_ru": "Урок начинается в девять часов.",
+     "ex_fr": "Le cours commence à neuf heures."
+    },
+    {
+     "ru": "уче'бник",
+     "fr": "manuel",
+     "ex_ru": "Это мой новый учебник.",
+     "ex_fr": "C'est mon nouveau manuel."
+    },
+    {
+     "ru": "тетра'дь",
+     "fr": "cahier (féminin)",
+     "ex_ru": "Где моя тетрадь?",
+     "ex_fr": "Où est mon cahier ?"
+    },
+    {
+     "ru": "ру'чка",
+     "fr": "stylo",
+     "ex_ru": "У тебя есть ручка?",
+     "ex_fr": "Tu as un stylo ?"
+    },
+    {
+     "ru": "слова'рь",
+     "fr": "dictionnaire (masculin)",
+     "ex_ru": "Я ищу слово в словаре.",
+     "ex_fr": "Je cherche le mot dans le dictionnaire."
+    },
+    {
+     "ru": "дома'шнее зада'ние",
+     "fr": "devoirs (à la maison)",
+     "ex_ru": "Домашнее задание сегодня лёгкое.",
+     "ex_fr": "Aujourd'hui, les devoirs sont faciles."
+    }
+   ]
+  },
+  "A2": {
+   "theme": "Les sports d'hiver",
+   "bases": {
+    "conjugaison": [
+     {
+      "verbe": "держа'ть",
+      "fr": "tenir",
+      "type": "2e conjugaison · accent mobile",
+      "formes": [
+       "держу'",
+       "де'ржишь",
+       "де'ржит",
+       "де'ржим",
+       "де'ржите",
+       "де'ржат"
+      ],
+      "remarque": "Malgré l'infinitif en -ать, c'est un verbe de la 2e conjugaison : -у, -ишь, -ит… -ат (après ж, on écrit у et а). L'accent est sur la terminaison avec я, puis il recule sur le radical.",
+      "exemple": {
+       "ru": "Ребёнок крепко держит маму за руку.",
+       "fr": "L'enfant tient fermement la main de sa maman."
+      }
+     },
+     {
+      "verbe": "ви'деть",
+      "fr": "voir",
+      "type": "2e conjugaison · д → ж avec я",
+      "formes": [
+       "ви'жу",
+       "ви'дишь",
+       "ви'дит",
+       "ви'дим",
+       "ви'дите",
+       "ви'дят"
+      ],
+      "remarque": "Le д du radical devient ж seulement à la forme я (вижу) ; partout ailleurs il reste д. L'accent ne bouge pas.",
+      "exemple": {
+       "ru": "Из окна я вижу горы.",
+       "fr": "De la fenêtre, je vois les montagnes."
+      }
+     },
+     {
+      "verbe": "хоте'ть",
+      "fr": "vouloir",
+      "type": "irrégulier · mélange des deux conjugaisons",
+      "formes": [
+       "хочу'",
+       "хо'чешь",
+       "хо'чет",
+       "хоти'м",
+       "хоти'те",
+       "хотя'т"
+      ],
+      "remarque": "Au singulier, il suit la 1re conjugaison avec т → ч (хочу, хочешь, хочет) ; au pluriel, la 2e (хотим, хотите, хотят), avec l'accent sur la terminaison.",
+      "exemple": {
+       "ru": "Мы хотим кататься на коньках.",
+       "fr": "Nous voulons faire du patin."
+      }
+     }
+    ],
+    "trous": {
+     "titre": "Un samedi à la montagne",
+     "texte": "В субботу мы с братом {1} в горы. Брат отлично катается на {2}, а я только учусь. Сначала я боялся {3} и часто падал. Потом я {4} помощи у инструктора, и он показал {5}, как правильно тормозить. Вечером мы {6} горячий шоколад в кафе.",
+     "fr": "Samedi, mon frère et moi sommes allés à la montagne. Mon frère skie très bien, moi j'apprends seulement. Au début, j'avais peur de la pente et je tombais souvent. Ensuite, j'ai demandé de l'aide au moniteur, et il m'a montré comment freiner correctement. Le soir, nous avons bu un chocolat chaud au café.",
+     "trous": [
+      {
+       "base": "пое'хать",
+       "indice": "мы … (passé)",
+       "reponse": "поехали",
+       "pourquoi": "Passé pluriel : radical + -ли ; поехать = partir en transport."
+      },
+      {
+       "base": "лы'жи",
+       "indice": "après на : sur quoi ?",
+       "reponse": "лыжах",
+       "pourquoi": "Кататься на + prépositionnel ; au pluriel, la terminaison est -ах."
+      },
+      {
+       "base": "склон",
+       "indice": "après боялся : de quoi ?",
+       "reponse": "склона",
+       "pourquoi": "Бояться se construit avec le génitif : masculin en -а."
+      },
+      {
+       "base": "попроси'ть",
+       "indice": "я … (passé, masculin)",
+       "reponse": "попросил",
+       "pourquoi": "Passé masculin : radical + -л ; perfectif car la demande a eu lieu une fois."
+      },
+      {
+       "base": "я",
+       "indice": "показал … : à qui ?",
+       "reponse": "мне",
+       "pourquoi": "On montre à quelqu'un : datif ; я → мне."
+      },
+      {
+       "base": "пить",
+       "indice": "мы … (passé)",
+       "reponse": "пили",
+       "pourquoi": "Passé pluriel de пить : пили."
+      }
+     ]
+    },
+    "cas": [
+     {
+      "cas": "nominatif",
+      "fr": "Dans notre ville, il y a une grande patinoire.",
+      "ru": "В нашем городе есть большой каток.",
+      "cle": "большой каток",
+      "base": "большо'й като'к",
+      "pourquoi": "Après есть (il y a), ce qui existe est le sujet : nominatif.",
+      "regle": "Nominatif masculin : adjectif en -ый/-ой/-ий (большой), nom en consonne (каток)."
+     },
+     {
+      "cas": "genitif",
+      "fr": "Nous avons passé cinq jours à la montagne.",
+      "ru": "Мы провели в горах пять дней.",
+      "cle": "дней",
+      "base": "день",
+      "pourquoi": "Après 5 et plus, le nom se met au génitif pluriel.",
+      "regle": "1 → nominatif (один день) ; 2, 3, 4 → génitif singulier (два дня) ; 5 et plus → génitif pluriel (пять дней)."
+     },
+     {
+      "cas": "datif",
+      "fr": "Le moniteur explique les règles aux enfants.",
+      "ru": "Инструктор объясняет детям правила.",
+      "cle": "детям",
+      "base": "де'ти",
+      "pourquoi": "On explique quelque chose à quelqu'un : la personne est au datif.",
+      "regle": "Datif pluriel : -ам/-ям pour tous les noms (детям, друзьям, студентам)."
+     },
+     {
+      "cas": "accusatif",
+      "fr": "J'ai acheté de nouveaux patins.",
+      "ru": "Я купил новые коньки.",
+      "cle": "новые коньки",
+      "base": "но'вые коньки'",
+      "pourquoi": "Новые коньки est le complément d'objet direct de купить : accusatif.",
+      "regle": "Accusatif pluriel des choses = nominatif pluriel : новые коньки, новые лыжи."
+     },
+     {
+      "cas": "instrumental",
+      "fr": "Je fais du snowboard avec mes amis.",
+      "ru": "Я катаюсь на сноуборде с друзьями.",
+      "cle": "друзьями",
+      "base": "друзья'",
+      "pourquoi": "С (avec, en compagnie de) se construit avec l'instrumental.",
+      "regle": "Instrumental pluriel : -ами/-ями (друзьями, студентами) ; exception : детьми."
+     },
+     {
+      "cas": "prepositionnel",
+      "fr": "En hiver, nous skions dans les Alpes.",
+      "ru": "Зимой мы катаемся на лыжах в Альпах.",
+      "cle": "Альпах",
+      "base": "А'льпы",
+      "pourquoi": "В + prépositionnel pour le lieu où l'on est (где ?).",
+      "regle": "Prépositionnel pluriel : -ах/-ях pour tous les noms (в Альпах, в горах, на лыжах)."
+     }
+    ]
+   },
+   "phrases": [
+    {
+     "sens": "fr-ru",
+     "fr": "L'hiver dernier, j'ai fait du ski pour la première fois.",
+     "ru": "Прошлой зимой я впервые катался на лыжах.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "Прошлой зимой я в первый раз встал на лыжи.",
+        "nuance": "Встать на лыжи (« monter sur des skis ») : expression courante pour dire qu'on a commencé à skier."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Прошлой",
+        "base": "про'шлый",
+        "forme": "adjectif féminin, instrumental singulier",
+        "pourquoi": "S'accorde avec зимой."
+       },
+       {
+        "ru": "зимой",
+        "base": "зима'",
+        "forme": "nom féminin, instrumental singulier (emploi adverbial)",
+        "pourquoi": "« En hiver » : instrumental sans préposition."
+       },
+       {
+        "ru": "я",
+        "base": "я",
+        "forme": "pronom personnel, nominatif",
+        "pourquoi": "Sujet de la phrase."
+       },
+       {
+        "ru": "впервые",
+        "base": "впервы'е",
+        "forme": "adverbe",
+        "pourquoi": "Pour la première fois."
+       },
+       {
+        "ru": "катался",
+        "base": "ката'ться",
+        "forme": "verbe imperfectif, passé masculin singulier",
+        "pourquoi": "Passé : radical + -л + -ся ; masculin car le locuteur est un homme."
+       },
+       {
+        "ru": "на",
+        "base": "на",
+        "forme": "préposition",
+        "pourquoi": "На + prépositionnel : sur quoi on glisse."
+       },
+       {
+        "ru": "лыжах",
+        "base": "лы'жи",
+        "forme": "nom pluriel, prépositionnel",
+        "pourquoi": "Кататься на лыжах = faire du ski."
+       }
+      ],
+      "points": [
+       {
+        "titre": "Кататься на + prépositionnel",
+        "explication": "Pour les sports de glisse, on dit кататься на + prépositionnel : на лыжах (ski), на коньках (patin), на санках (luge), на сноуборде.",
+        "exemples": [
+         {
+          "ru": "Дети катаются на санках.",
+          "fr": "Les enfants font de la luge."
+         },
+         {
+          "ru": "Ты катаешься на коньках?",
+          "fr": "Tu fais du patin ?"
+         }
+        ]
+       },
+       {
+        "titre": "Прошлой зимой",
+        "explication": "Avec les saisons, on emploie l'instrumental : зимой, летом. Avec un adjectif, les deux s'accordent : прошлой зимой (l'hiver dernier), этим летом (cet été).",
+        "exemples": [
+         {
+          "ru": "Этим летом я был на море.",
+          "fr": "Cet été, j'étais à la mer."
+         }
+        ]
+       }
+      ],
+      "astuce": "Sports de glisse : кататься НА + prépositionnel (на лыжах, на коньках)."
+     }
+    },
+    {
+     "sens": "fr-ru",
+     "fr": "Demain, nous irons à la patinoire avec les enfants.",
+     "ru": "Завтра мы пойдём на каток с детьми.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "Завтра мы с детьми пойдём на каток.",
+        "nuance": "Мы с детьми = « les enfants et moi » : tournure très russe pour dire qu'on fait quelque chose ensemble."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Завтра",
+        "base": "за'втра",
+        "forme": "adverbe",
+        "pourquoi": "Demain."
+       },
+       {
+        "ru": "мы",
+        "base": "мы",
+        "forme": "pronom personnel, nominatif",
+        "pourquoi": "Sujet de la phrase."
+       },
+       {
+        "ru": "пойдём",
+        "base": "пойти'",
+        "forme": "verbe perfectif, futur, 1re personne du pluriel",
+        "pourquoi": "Futur de пойти : aller à pied, un trajet précis."
+       },
+       {
+        "ru": "на",
+        "base": "на",
+        "forme": "préposition",
+        "pourquoi": "На + accusatif : direction (куда ?)."
+       },
+       {
+        "ru": "каток",
+        "base": "като'к",
+        "forme": "nom masculin, accusatif singulier",
+        "pourquoi": "Masculin de chose : accusatif = nominatif."
+       },
+       {
+        "ru": "с",
+        "base": "с",
+        "forme": "préposition",
+        "pourquoi": "С + instrumental : avec."
+       },
+       {
+        "ru": "детьми",
+        "base": "де'ти",
+        "forme": "nom pluriel, instrumental",
+        "pourquoi": "Forme irrégulière : детьми (et non детями)."
+       }
+      ],
+      "points": [
+       {
+        "titre": "Le futur de пойти",
+        "explication": "Le futur d'un verbe perfectif se forme comme un présent : пойду, пойдёшь, пойдёт, пойдём, пойдёте, пойдут. Pour un trajet en transport, on emploie поехать : поедем.",
+        "exemples": [
+         {
+          "ru": "Я пойду в магазин.",
+          "fr": "J'irai au magasin."
+         },
+         {
+          "ru": "Мы поедем в горы.",
+          "fr": "Nous irons à la montagne."
+         }
+        ]
+       },
+       {
+        "titre": "На каток / на катке",
+        "explication": "Куда ? (où vas-tu ?) → на каток, accusatif. Где ? (où es-tu ?) → на катке, prépositionnel (le о disparaît).",
+        "exemples": [
+         {
+          "ru": "Мы на катке.",
+          "fr": "Nous sommes à la patinoire."
+         }
+        ]
+       }
+      ],
+      "astuce": "Куда ? → accusatif ; где ? → prépositionnel : на каток / на катке."
+     }
+    },
+    {
+     "sens": "fr-ru",
+     "fr": "Il fait froid, mais les enfants ne veulent pas rentrer à la maison.",
+     "ru": "Холодно, но дети не хотят идти домой.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "На улице холодно, но дети не хотят возвращаться домой.",
+        "nuance": "Plus précis : на улице (dehors) et возвращаться (rentrer, revenir)."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Холодно",
+        "base": "хо'лодно",
+        "forme": "adverbe (phrase impersonnelle)",
+        "pourquoi": "« Il fait froid » : pas de sujet en russe."
+       },
+       {
+        "ru": "но",
+        "base": "но",
+        "forme": "conjonction",
+        "pourquoi": "Mais."
+       },
+       {
+        "ru": "дети",
+        "base": "де'ти",
+        "forme": "nom pluriel, nominatif",
+        "pourquoi": "Sujet ; pluriel irrégulier de ребёнок."
+       },
+       {
+        "ru": "не",
+        "base": "не",
+        "forme": "particule de négation",
+        "pourquoi": "Se place juste avant le verbe."
+       },
+       {
+        "ru": "хотят",
+        "base": "хоте'ть",
+        "forme": "verbe, 3e personne du pluriel, présent",
+        "pourquoi": "Au pluriel, хотеть suit la 2e conjugaison : хотят."
+       },
+       {
+        "ru": "идти",
+        "base": "идти'",
+        "forme": "verbe, infinitif",
+        "pourquoi": "Après хотеть, on met l'infinitif."
+       },
+       {
+        "ru": "домой",
+        "base": "домо'й",
+        "forme": "adverbe",
+        "pourquoi": "« À la maison » avec mouvement (куда ?)."
+       }
+      ],
+      "points": [
+       {
+        "titre": "Домой ou дома ?",
+        "explication": "Домой = vers la maison, avec un verbe de mouvement ; дома = à la maison, sans mouvement.",
+        "exemples": [
+         {
+          "ru": "Я иду домой.",
+          "fr": "Je rentre à la maison."
+         },
+         {
+          "ru": "Я сейчас дома.",
+          "fr": "Je suis à la maison maintenant."
+         }
+        ]
+       },
+       {
+        "titre": "Холодно, мне холодно",
+        "explication": "Pour la météo et les sensations, le russe emploie une phrase sans sujet avec un adverbe en -о : холодно, тепло. Pour une personne, on ajoute le datif : мне холодно (j'ai froid).",
+        "exemples": [
+         {
+          "ru": "Мне холодно.",
+          "fr": "J'ai froid."
+         }
+        ]
+       }
+      ],
+      "astuce": "Домой → on bouge ; дома → on y est."
+     }
+    },
+    {
+     "sens": "ru-fr",
+     "fr": "En janvier, nous irons à la montagne pour une semaine.",
+     "ru": "В январе мы поедем в горы на неделю.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "В январе мы на неделю едем в горы.",
+        "nuance": "Le présent едем peut exprimer un projet déjà décidé, comme en français « nous partons »."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "В",
+        "base": "в",
+        "forme": "préposition",
+        "pourquoi": "В + prépositionnel pour les mois."
+       },
+       {
+        "ru": "январе",
+        "base": "янва'рь",
+        "forme": "nom masculin, prépositionnel singulier",
+        "pourquoi": "В январе : -ь devient -е."
+       },
+       {
+        "ru": "мы",
+        "base": "мы",
+        "forme": "pronom personnel, nominatif",
+        "pourquoi": "Sujet de la phrase."
+       },
+       {
+        "ru": "поедем",
+        "base": "пое'хать",
+        "forme": "verbe perfectif, futur, 1re personne du pluriel",
+        "pourquoi": "Поехать = partir en transport : мы поедем."
+       },
+       {
+        "ru": "в",
+        "base": "в",
+        "forme": "préposition",
+        "pourquoi": "В + accusatif : direction."
+       },
+       {
+        "ru": "горы",
+        "base": "гора'",
+        "forme": "nom féminin, accusatif pluriel",
+        "pourquoi": "В горы = à la montagne (direction) ; pour les choses, accusatif pluriel = nominatif pluriel."
+       },
+       {
+        "ru": "на",
+        "base": "на",
+        "forme": "préposition",
+        "pourquoi": "На + accusatif : durée prévue."
+       },
+       {
+        "ru": "неделю",
+        "base": "неде'ля",
+        "forme": "nom féminin, accusatif singulier",
+        "pourquoi": "-я devient -ю à l'accusatif."
+       }
+      ],
+      "points": [
+       {
+        "titre": "На + durée prévue",
+        "explication": "На + accusatif indique pour combien de temps on prévoit quelque chose : на неделю, на два дня. Sans на, l'accusatif indique la durée réelle : мы были там неделю.",
+        "exemples": [
+         {
+          "ru": "Я приехал на три дня.",
+          "fr": "Je suis venu pour trois jours."
+         },
+         {
+          "ru": "Мы жили там неделю.",
+          "fr": "Nous avons vécu là-bas une semaine."
+         }
+        ]
+       },
+       {
+        "titre": "В горы / в горах",
+        "explication": "« À la montagne » se dit au pluriel : в горы (direction), в горах (lieu).",
+        "exemples": [
+         {
+          "ru": "Мы отдыхаем в горах.",
+          "fr": "Nous sommes en vacances à la montagne."
+         }
+        ]
+       }
+      ],
+      "astuce": "На неделю = pour une semaine (prévu) ; неделю = pendant une semaine (réel)."
+     }
+    },
+    {
+     "sens": "ru-fr",
+     "fr": "Je suis tombé sur la glace, mais heureusement, je ne me suis rien cassé.",
+     "ru": "Я упал на льду, но, к счастью, ничего не сломал.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "Я поскользнулся на льду, но, к счастью, ничего себе не сломал.",
+        "nuance": "Поскользнуться = glisser ; себе insiste sur le fait qu'il s'agit de son propre corps."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Я",
+        "base": "я",
+        "forme": "pronom personnel, nominatif",
+        "pourquoi": "Sujet de la phrase."
+       },
+       {
+        "ru": "упал",
+        "base": "упа'сть",
+        "forme": "verbe perfectif, passé masculin singulier",
+        "pourquoi": "Action unique et terminée : perfectif."
+       },
+       {
+        "ru": "на",
+        "base": "на",
+        "forme": "préposition",
+        "pourquoi": "На + prépositionnel : lieu."
+       },
+       {
+        "ru": "льду",
+        "base": "лёд",
+        "forme": "nom masculin, prépositionnel en -у",
+        "pourquoi": "Quelques noms masculins prennent -у après в ou на : на льду, в снегу."
+       },
+       {
+        "ru": "но",
+        "base": "но",
+        "forme": "conjonction",
+        "pourquoi": "Mais."
+       },
+       {
+        "ru": "к счастью",
+        "base": "к сча'стью",
+        "forme": "expression (к + datif)",
+        "pourquoi": "« Heureusement » ; entre virgules."
+       },
+       {
+        "ru": "ничего",
+        "base": "ничего'",
+        "forme": "pronom négatif, génitif",
+        "pourquoi": "Avec ничего, on garde aussi не devant le verbe."
+       },
+       {
+        "ru": "не",
+        "base": "не",
+        "forme": "particule de négation",
+        "pourquoi": "Double négation obligatoire."
+       },
+       {
+        "ru": "сломал",
+        "base": "слома'ть",
+        "forme": "verbe perfectif, passé masculin singulier",
+        "pourquoi": "Le résultat compte : rien de cassé."
+       }
+      ],
+      "points": [
+       {
+        "titre": "La double négation",
+        "explication": "En russe, ничего, никто, никогда s'emploient toujours avec не devant le verbe : я ничего не сломал. Ce n'est pas une faute, c'est obligatoire.",
+        "exemples": [
+         {
+          "ru": "Я никого не видел.",
+          "fr": "Je n'ai vu personne."
+         },
+         {
+          "ru": "Он никогда не катается на лыжах.",
+          "fr": "Il ne fait jamais de ski."
+         }
+        ]
+       },
+       {
+        "titre": "На льду, в снегу",
+        "explication": "Quelques noms masculins ont un prépositionnel de lieu en -у accentué : на льду, в снегу, в лесу, на мосту.",
+        "exemples": [
+         {
+          "ru": "Дети играют в снегу.",
+          "fr": "Les enfants jouent dans la neige."
+         }
+        ]
+       }
+      ],
+      "astuce": "Ничего + не : deux négations pour un seul « rien »."
+     }
+    }
+   ],
+   "image": {
+    "scene": "parc-hiver",
+    "modele": {
+     "ru": "Это зимний парк. Везде лежит снег, и всё ещё идёт снег. Ёлки покрыты снегом. В парке стоит снеговик: у него чёрная шляпа и нос из морковки. Ребёнок в красном пальто тянет санки. В парке есть ещё деревянная скамейка.",
+     "fr": "C'est un parc en hiver. Il y a de la neige partout, et il neige encore. Les sapins sont couverts de neige. Dans le parc, il y a un bonhomme de neige : il a un chapeau noir et un nez en carotte. Un enfant en manteau rouge tire une luge. Dans le parc, il y a aussi un banc en bois."
+    },
+    "conseils": [
+     "Покрыт + instrumental : ёлки покрыты снегом (couverts de neige).",
+     "Лежит снег = il y a de la neige au sol ; идёт снег = il neige.",
+     "Санки s'emploie toujours au pluriel : тянет санки, катается на санках."
+    ]
+   },
+   "questions": [
+    {
+     "ru": "Ты любишь зиму? Почему?",
+     "fr": "Tu aimes l'hiver ? Pourquoi ?",
+     "reponses": [
+      {
+       "ru": "Да, люблю. Зимой очень красиво.",
+       "fr": "Oui, j'aime bien. En hiver, c'est très beau."
+      },
+      {
+       "ru": "Да, я очень люблю зиму, потому что можно кататься на лыжах, а вечером пить горячий чай дома.",
+       "fr": "Oui, j'aime beaucoup l'hiver, parce qu'on peut faire du ski et, le soir, boire du thé chaud à la maison."
+      },
+      {
+       "ru": "Нет, не очень. Зимой холодно и рано темнеет, поэтому я больше люблю лето.",
+       "fr": "Non, pas trop. En hiver, il fait froid et la nuit tombe tôt, alors je préfère l'été."
+      }
+     ],
+     "tournures": [
+      {
+       "ru": "Я люблю…",
+       "fr": "J'aime…",
+       "usage": "Зима → люблю зиму : -а devient -у à l'accusatif."
+      },
+      {
+       "ru": "можно…",
+       "fr": "on peut…",
+       "usage": "Pour dire qu'une chose est possible, sans sujet : зимой можно кататься на санках."
+      },
+      {
+       "ru": "рано темнеет",
+       "fr": "la nuit tombe tôt",
+       "usage": "Verbe sans sujet, comme холодно."
+      },
+      {
+       "ru": "я больше люблю…",
+       "fr": "je préfère…",
+       "usage": "Pour comparer deux choses qu'on aime."
+      }
+     ],
+     "vocabulaire": [
+      {
+       "ru": "зи'мний",
+       "fr": "d'hiver"
+      },
+      {
+       "ru": "темне'ть",
+       "fr": "faire nuit, s'assombrir"
+      },
+      {
+       "ru": "горя'чий",
+       "fr": "chaud, brûlant"
+      },
+      {
+       "ru": "ле'то",
+       "fr": "été"
+      },
+      {
+       "ru": "моро'з",
+       "fr": "grand froid, gel"
+      }
+     ],
+     "conseils": [
+      "Après люблю : un nom à l'accusatif (зиму) ou un verbe à l'infinitif (кататься).",
+      "Pour une cause, utilise потому что ; pour une conséquence, поэтому."
+     ]
+    },
+    {
+     "ru": "Ты когда-нибудь катался на лыжах или на коньках?",
+     "fr": "As-tu déjà fait du ski ou du patin ?",
+     "reponses": [
+      {
+       "ru": "Да, я катался на коньках в детстве.",
+       "fr": "Oui, j'ai fait du patin quand j'étais enfant."
+      },
+      {
+       "ru": "Да, несколько раз. Первый раз я поехал в Альпы с друзьями, много падал, но мне очень понравилось.",
+       "fr": "Oui, plusieurs fois. La première fois, je suis allé dans les Alpes avec des amis, je suis souvent tombé, mais ça m'a beaucoup plu."
+      },
+      {
+       "ru": "Нет, никогда не катался: я боюсь упасть и сломать ногу.",
+       "fr": "Non, je n'en ai jamais fait : j'ai peur de tomber et de me casser une jambe."
+      }
+     ],
+     "tournures": [
+      {
+       "ru": "когда-нибудь",
+       "fr": "déjà, un jour (dans une question)",
+       "usage": "Pour demander si quelqu'un a déjà vécu quelque chose : ты когда-нибудь был в России?"
+      },
+      {
+       "ru": "в детстве",
+       "fr": "dans mon enfance",
+       "usage": "В + prépositionnel pour une période de la vie."
+      },
+      {
+       "ru": "мне понравилось",
+       "fr": "ça m'a plu",
+       "usage": "Понравиться + datif de la personne ; le verbe s'accorde avec ce qui plaît."
+      },
+      {
+       "ru": "я боюсь…",
+       "fr": "j'ai peur de…",
+       "usage": "Бояться + infinitif (боюсь упасть) ou + génitif (боюсь холода)."
+      }
+     ],
+     "vocabulaire": [
+      {
+       "ru": "не'сколько раз",
+       "fr": "plusieurs fois"
+      },
+      {
+       "ru": "па'дать",
+       "fr": "tomber (souvent)"
+      },
+      {
+       "ru": "горнолы'жный куро'рт",
+       "fr": "station de ski"
+      },
+      {
+       "ru": "боя'ться",
+       "fr": "avoir peur"
+      },
+      {
+       "ru": "нога'",
+       "fr": "jambe, pied"
+      }
+     ],
+     "conseils": [
+      "Pour une expérience passée, l'imperfectif suffit : я катался (j'en ai déjà fait).",
+      "Pour un événement unique avec un résultat, le perfectif : я упал, мне понравилось.",
+      "Au passé masculin : катался, падал, поехал."
+     ]
+    },
+    {
+     "ru": "Как ты обычно проводишь выходные зимой?",
+     "fr": "Comment passes-tu d'habitude tes week-ends en hiver ?",
+     "reponses": [
+      {
+       "ru": "Обычно я отдыхаю дома и читаю.",
+       "fr": "D'habitude, je me repose à la maison et je lis."
+      },
+      {
+       "ru": "Если есть снег, я езжу в горы кататься на лыжах. Если снега нет, я гуляю с друзьями по городу или хожу в кино.",
+       "fr": "S'il y a de la neige, je vais à la montagne faire du ski. S'il n'y en a pas, je me promène en ville avec des amis ou je vais au cinéma."
+      },
+      {
+       "ru": "Зимой я мало гуляю, потому что быстро замерзаю. Я больше люблю ходить в бассейн.",
+       "fr": "En hiver, je me promène peu parce que j'ai vite froid. Je préfère aller à la piscine."
+      }
+     ],
+     "tournures": [
+      {
+       "ru": "проводить выходные",
+       "fr": "passer le week-end",
+       "usage": "Проводить + accusatif pour une période : проводить выходные, отпуск, вечер."
+      },
+      {
+       "ru": "я езжу / я хожу",
+       "fr": "je vais (régulièrement)",
+       "usage": "Pour une habitude, verbes de mouvement multidirectionnels : ездить (en transport), ходить (à pied)."
+      },
+      {
+       "ru": "если есть… / если нет…",
+       "fr": "s'il y a… / s'il n'y a pas…",
+       "usage": "Après нет, le nom passe au génitif : снега нет."
+      }
+     ],
+     "vocabulaire": [
+      {
+       "ru": "обы'чно",
+       "fr": "d'habitude"
+      },
+      {
+       "ru": "проводи'ть",
+       "fr": "passer (du temps)"
+      },
+      {
+       "ru": "отдыха'ть",
+       "fr": "se reposer"
+      },
+      {
+       "ru": "замерза'ть",
+       "fr": "avoir froid, geler"
+      },
+      {
+       "ru": "го'ры",
+       "fr": "montagnes"
+      }
+     ],
+     "conseils": [
+      "Pour les habitudes, utilise le présent avec обычно, часто, иногда.",
+      "Ездить : я езжу (д → ж), ты ездишь."
+     ]
+    }
+   ],
+   "vocabulaire": [
+    {
+     "ru": "лы'жи",
+     "fr": "skis",
+     "ex_ru": "Мои лыжи стоят у двери.",
+     "ex_fr": "Mes skis sont près de la porte."
+    },
+    {
+     "ru": "коньки'",
+     "fr": "patins à glace",
+     "ex_ru": "Где мои коньки?",
+     "ex_fr": "Où sont mes patins ?"
+    },
+    {
+     "ru": "като'к",
+     "fr": "patinoire",
+     "ex_ru": "Каток открыт до десяти вечера.",
+     "ex_fr": "La patinoire est ouverte jusqu'à dix heures du soir."
+    },
+    {
+     "ru": "ката'ться",
+     "fr": "glisser (faire du ski, du patin, de la luge)",
+     "ex_ru": "Я люблю кататься на коньках.",
+     "ex_fr": "J'aime faire du patin."
+    },
+    {
+     "ru": "инстру'ктор",
+     "fr": "moniteur",
+     "ex_ru": "Инструктор объяснил мне, как тормозить.",
+     "ex_fr": "Le moniteur m'a expliqué comment freiner."
+    },
+    {
+     "ru": "склон",
+     "fr": "pente, piste",
+     "ex_ru": "Этот склон очень крутой.",
+     "ex_fr": "Cette pente est très raide."
+    },
+    {
+     "ru": "замёрзнуть",
+     "fr": "avoir très froid, geler (perfectif)",
+     "ex_ru": "Я совсем замёрз!",
+     "ex_fr": "Je suis complètement gelé !"
+    },
+    {
+     "ru": "упа'сть",
+     "fr": "tomber (perfectif)",
+     "ex_ru": "Осторожно, не упади!",
+     "ex_fr": "Attention, ne tombe pas !"
+    }
+   ]
+  },
+  "B1": {
+   "theme": "Déménager",
+   "bases": {
+    "conjugaison": [
+     {
+      "verbe": "собира'ться",
+      "fr": "s'apprêter à, avoir l'intention de",
+      "type": "1re conjugaison · pronominal en -ся",
+      "formes": [
+       "собира'юсь",
+       "собира'ешься",
+       "собира'ется",
+       "собира'емся",
+       "собира'етесь",
+       "собира'ются"
+      ],
+      "remarque": "On conjugue собирать (-аю, -аешь…), puis on ajoute -ся après une consonne et -сь après une voyelle : собираюсь, собираетесь. Suivi d'un infinitif perfectif, il exprime une intention : собираюсь переехать.",
+      "exemple": {
+       "ru": "Мы собираемся переехать весной.",
+       "fr": "Nous avons l'intention de déménager au printemps."
+      }
+     },
+     {
+      "verbe": "продава'ть",
+      "fr": "vendre",
+      "type": "verbe en -авать · -ва- disparaît au présent",
+      "formes": [
+       "продаю'",
+       "продаёшь",
+       "продаёт",
+       "продаём",
+       "продаёте",
+       "продаю'т"
+      ],
+      "remarque": "Comme давать, узнавать ou вставать, le -ва- tombe au présent : прода-ю, прода-ёшь. Les terminaisons sont accentuées, d'où le ё. Le perfectif est продать (продам, продашь…).",
+      "exemple": {
+       "ru": "Соседи продают старый диван.",
+       "fr": "Les voisins vendent leur vieux canapé."
+      }
+     },
+     {
+      "verbe": "класть",
+      "fr": "poser (à plat), mettre",
+      "type": "irrégulier · radical клад-",
+      "formes": [
+       "кладу'",
+       "кладёшь",
+       "кладёт",
+       "кладём",
+       "кладёте",
+       "кладу'т"
+      ],
+      "remarque": "Le radical devient клад- et la terminaison est toujours accentuée. Le perfectif est un autre verbe : положить (положу, положишь). Класть = poser à plat ; ставить = poser debout.",
+      "exemple": {
+       "ru": "Я кладу книги в коробку.",
+       "fr": "Je mets les livres dans le carton."
+      }
+     }
+    ],
+    "trous": {
+     "titre": "Le jour du déménagement",
+     "texte": "В прошлом месяце мы наконец переехали в {1}. Целую неделю мы упаковывали вещи и подписывали каждую коробку, чтобы потом не {2}. Я не думал, что у нас столько {3}. Друзья, которые нам {4}, таскали мебель до {5}. Если бы не они, мы бы не {6} всё сделать за один день.",
+     "fr": "Le mois dernier, nous avons enfin déménagé dans un nouvel appartement. Pendant toute une semaine, nous avons emballé nos affaires et étiqueté chaque carton pour ne pas nous y perdre ensuite. Je ne pensais pas que nous avions autant de vieilles affaires. Les amis qui nous aidaient ont porté les meubles jusque tard le soir. Sans eux, nous n'aurions pas réussi à tout faire en un seul jour.",
+     "trous": [
+      {
+       "base": "но'вая кварти'ра",
+       "indice": "après в : vers où ?",
+       "reponse": "новую квартиру",
+       "pourquoi": "Direction (куда ?) : в + accusatif ; féminin -ую / -у."
+      },
+      {
+       "base": "запу'таться",
+       "indice": "чтобы не … (même sujet)",
+       "reponse": "запутаться",
+       "pourquoi": "Même sujet dans les deux parties : чтобы + infinitif."
+      },
+      {
+       "base": "ста'рая вещь",
+       "indice": "après столько : combien de ?",
+       "reponse": "старых вещей",
+       "pourquoi": "Столько (autant de) + génitif pluriel : -ых pour l'adjectif, вещей pour вещь."
+      },
+      {
+       "base": "помога'ть",
+       "indice": "которые нам … (passé)",
+       "reponse": "помогали",
+       "pourquoi": "Passé pluriel imperfectif : l'aide a duré toute la journée."
+      },
+      {
+       "base": "по'здний ве'чер",
+       "indice": "après до : jusqu'à quand ?",
+       "reponse": "позднего вечера",
+       "pourquoi": "До + génitif ; поздний est un adjectif mou : -его."
+      },
+      {
+       "base": "успе'ть",
+       "indice": "conditionnel : мы бы не …",
+       "reponse": "успели",
+       "pourquoi": "Avec бы, le verbe est toujours au passé, ici au pluriel."
+      }
+     ]
+    },
+    "cas": [
+     {
+      "cas": "nominatif",
+      "fr": "Les nouveaux voisins ont l'air très sympathiques.",
+      "ru": "Новые соседи кажутся очень приятными.",
+      "cle": "Новые соседи",
+      "base": "но'вый сосе'д",
+      "pourquoi": "Le groupe est le sujet de кажутся : nominatif pluriel.",
+      "regle": "Nominatif pluriel : adjectif en -ые/-ие, nom en -ы/-и (сосед → соседи, pluriel à radical mou)."
+     },
+     {
+      "cas": "genitif",
+      "fr": "Nous avons tout transporté, sauf la vieille armoire.",
+      "ru": "Мы перевезли всё, кроме старого шкафа.",
+      "cle": "старого шкафа",
+      "base": "ста'рый шкаф",
+      "pourquoi": "Кроме (sauf, à part) est toujours suivi du génitif.",
+      "regle": "Génitif singulier masculin : adjectif en -ого/-его, nom en -а/-я (старого шкафа)."
+     },
+     {
+      "cas": "datif",
+      "fr": "Grâce à nos amis, le déménagement s'est passé vite.",
+      "ru": "Благодаря нашим друзьям переезд прошёл быстро.",
+      "cle": "нашим друзьям",
+      "base": "наш друг",
+      "pourquoi": "Благодаря (grâce à) se construit avec le datif.",
+      "regle": "Datif pluriel : possessif et adjectif en -им/-ым, nom en -ам/-ям (нашим друзьям)."
+     },
+     {
+      "cas": "accusatif",
+      "fr": "Nous avons loué un appartement spacieux en centre-ville.",
+      "ru": "Мы сняли просторную квартиру в центре города.",
+      "cle": "просторную квартиру",
+      "base": "просто'рная кварти'ра",
+      "pourquoi": "Снять (louer) a un complément d'objet direct : accusatif.",
+      "regle": "Accusatif féminin singulier : adjectif en -ую/-юю, nom en -у/-ю (просторную квартиру)."
+     },
+     {
+      "cas": "instrumental",
+      "fr": "Le canapé est resté coincé entre la porte et le mur.",
+      "ru": "Диван застрял между дверью и стеной.",
+      "cle": "дверью и стеной",
+      "base": "дверь и стена'",
+      "pourquoi": "Между (entre) se construit avec l'instrumental.",
+      "regle": "Instrumental féminin : -ой/-ей pour les noms en -а/-я (стеной), -ью pour les noms en -ь (дверью)."
+     },
+     {
+      "cas": "prepositionnel",
+      "fr": "Maintenant, nous habitons au troisième étage d'un immeuble neuf.",
+      "ru": "Теперь мы живём на третьем этаже нового дома.",
+      "cle": "третьем этаже",
+      "base": "тре'тий эта'ж",
+      "pourquoi": "На + prépositionnel pour l'étage où l'on se trouve (где ?).",
+      "regle": "Prépositionnel masculin : adjectif en -ом/-ем (третий → третьем, adjectif particulier), nom en -е (этаже)."
+     }
+    ]
+   },
+   "phrases": [
+    {
+     "sens": "fr-ru",
+     "fr": "Nous avons cherché un appartement pendant deux mois avant de trouver celui qui nous convenait.",
+     "ru": "Мы искали квартиру два месяца, прежде чем нашли ту, которая нам подошла.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "Мы два месяца искали квартиру, пока не нашли подходящую.",
+        "nuance": "Пока не + perfectif = « jusqu'à ce que » ; подходящую (qui convient) remplace la relative."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Мы",
+        "base": "мы",
+        "forme": "pronom personnel, nominatif",
+        "pourquoi": "Sujet de la phrase."
+       },
+       {
+        "ru": "искали",
+        "base": "иска'ть",
+        "forme": "verbe imperfectif, passé pluriel",
+        "pourquoi": "Imperfectif : la recherche a duré."
+       },
+       {
+        "ru": "квартиру",
+        "base": "кварти'ра",
+        "forme": "nom féminin, accusatif singulier",
+        "pourquoi": "Complément d'objet direct."
+       },
+       {
+        "ru": "два",
+        "base": "два",
+        "forme": "numéral, accusatif",
+        "pourquoi": "La durée s'exprime sans préposition."
+       },
+       {
+        "ru": "месяца",
+        "base": "ме'сяц",
+        "forme": "nom masculin, génitif singulier",
+        "pourquoi": "Après два, три, четыре : génitif singulier."
+       },
+       {
+        "ru": "прежде чем",
+        "base": "пре'жде чем",
+        "forme": "conjonction",
+        "pourquoi": "« Avant de / avant que » ; ici suivi d'un verbe conjugué."
+       },
+       {
+        "ru": "нашли",
+        "base": "найти'",
+        "forme": "verbe perfectif, passé pluriel",
+        "pourquoi": "Perfectif : le résultat est atteint."
+       },
+       {
+        "ru": "ту",
+        "base": "тот",
+        "forme": "pronom démonstratif féminin, accusatif",
+        "pourquoi": "« Celle » : remplace квартиру, à l'accusatif comme lui."
+       },
+       {
+        "ru": "которая",
+        "base": "кото'рый",
+        "forme": "pronom relatif féminin, nominatif",
+        "pourquoi": "Féminin comme квартира, nominatif car sujet de подошла."
+       },
+       {
+        "ru": "нам",
+        "base": "мы",
+        "forme": "pronom personnel, datif",
+        "pourquoi": "Подойти + datif : convenir à quelqu'un."
+       },
+       {
+        "ru": "подошла",
+        "base": "подойти'",
+        "forme": "verbe perfectif, passé féminin singulier",
+        "pourquoi": "S'accorde avec которая (féminin)."
+       }
+      ],
+      "points": [
+       {
+        "titre": "Искать / найти",
+        "explication": "Искать (imperfectif) décrit la recherche, le processus ; найти (perfectif) le résultat. Искали два месяца = la recherche a duré ; нашли = on a trouvé.",
+        "exemples": [
+         {
+          "ru": "Я долго искал ключи и наконец нашёл их.",
+          "fr": "J'ai longtemps cherché mes clés et je les ai enfin trouvées."
+         }
+        ]
+       },
+       {
+        "titre": "Который s'accorde",
+        "explication": "Который prend le genre et le nombre du mot qu'il remplace (квартира → которая), mais son cas dépend de son rôle dans la relative : ici sujet, donc nominatif.",
+        "exemples": [
+         {
+          "ru": "Это квартира, которую мы сняли.",
+          "fr": "C'est l'appartement que nous avons loué."
+         }
+        ]
+       }
+      ],
+      "astuce": "Imperfectif = le film de l'action ; perfectif = la photo du résultat."
+     }
+    },
+    {
+     "sens": "fr-ru",
+     "fr": "Si le loyer était moins cher, nous resterions en centre-ville.",
+     "ru": "Если бы аренда была дешевле, мы бы остались в центре города.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "Будь аренда дешевле, мы бы остались в центре.",
+        "nuance": "Будь + sujet : tournure plus littéraire pour « si… était »."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Если бы",
+        "base": "е'сли бы",
+        "forme": "conjonction + particule",
+        "pourquoi": "Condition irréelle : если бы + passé."
+       },
+       {
+        "ru": "аренда",
+        "base": "аре'нда",
+        "forme": "nom féminin, nominatif singulier",
+        "pourquoi": "Sujet de la condition."
+       },
+       {
+        "ru": "была",
+        "base": "быть",
+        "forme": "verbe, passé féminin singulier",
+        "pourquoi": "Avec бы, on emploie toujours le passé ; accord avec аренда."
+       },
+       {
+        "ru": "дешевле",
+        "base": "деше'вле",
+        "forme": "comparatif de дешёвый",
+        "pourquoi": "« Moins cher » : forme invariable."
+       },
+       {
+        "ru": "мы",
+        "base": "мы",
+        "forme": "pronom personnel, nominatif",
+        "pourquoi": "Sujet de la principale."
+       },
+       {
+        "ru": "бы",
+        "base": "бы",
+        "forme": "particule",
+        "pourquoi": "Se répète dans la principale pour marquer le conditionnel."
+       },
+       {
+        "ru": "остались",
+        "base": "оста'ться",
+        "forme": "verbe perfectif, passé pluriel",
+        "pourquoi": "Rester, ne pas partir : résultat."
+       },
+       {
+        "ru": "в",
+        "base": "в",
+        "forme": "préposition",
+        "pourquoi": "В + prépositionnel : lieu."
+       },
+       {
+        "ru": "центре",
+        "base": "центр",
+        "forme": "nom masculin, prépositionnel singulier",
+        "pourquoi": "Où ? → в центре."
+       },
+       {
+        "ru": "города",
+        "base": "го'род",
+        "forme": "nom masculin, génitif singulier",
+        "pourquoi": "Complément du nom : le centre « de la ville »."
+       }
+      ],
+      "points": [
+       {
+        "titre": "Le conditionnel en бы",
+        "explication": "Il n'y a qu'une forme : verbe au passé + бы, dans la condition (если бы…) comme dans la conséquence (мы бы…). Le moment (présent, passé) se comprend par le contexte.",
+        "exemples": [
+         {
+          "ru": "Если бы у меня было время, я бы тебе помог.",
+          "fr": "Si j'avais le temps, je t'aiderais."
+         }
+        ]
+       },
+       {
+        "titre": "Les comparatifs courts",
+        "explication": "Ils sont invariables : дешёвый → дешевле, дорогой → дороже, большой → больше. Le second terme se met au génitif ou après чем.",
+        "exemples": [
+         {
+          "ru": "Эта квартира дешевле той.",
+          "fr": "Cet appartement est moins cher que celui-là."
+         }
+        ]
+       }
+      ],
+      "astuce": "Если бы… бы… : deux бы, deux verbes au passé."
+     }
+    },
+    {
+     "sens": "fr-ru",
+     "fr": "Avant de déménager, il faut résilier le bail et prévenir le propriétaire.",
+     "ru": "Перед переездом нужно расторгнуть договор и предупредить хозяина квартиры.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "До переезда надо расторгнуть договор аренды и предупредить хозяина.",
+        "nuance": "До + génitif : « avant », sens plus large ; надо est un peu plus familier que нужно."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Перед",
+        "base": "пе'ред",
+        "forme": "préposition",
+        "pourquoi": "Перед + instrumental : juste avant un moment ou une action."
+       },
+       {
+        "ru": "переездом",
+        "base": "перее'зд",
+        "forme": "nom masculin, instrumental singulier",
+        "pourquoi": "Après перед : instrumental en -ом."
+       },
+       {
+        "ru": "нужно",
+        "base": "ну'жно",
+        "forme": "mot prédicatif",
+        "pourquoi": "« Il faut » : phrase impersonnelle + infinitif."
+       },
+       {
+        "ru": "расторгнуть",
+        "base": "расто'ргнуть",
+        "forme": "verbe perfectif, infinitif",
+        "pourquoi": "Démarche unique : perfectif."
+       },
+       {
+        "ru": "договор",
+        "base": "догово'р",
+        "forme": "nom masculin, accusatif singulier",
+        "pourquoi": "Complément d'objet ; chose : accusatif = nominatif."
+       },
+       {
+        "ru": "и",
+        "base": "и",
+        "forme": "conjonction",
+        "pourquoi": "Et."
+       },
+       {
+        "ru": "предупредить",
+        "base": "предупреди'ть",
+        "forme": "verbe perfectif, infinitif",
+        "pourquoi": "Prévenir une fois : perfectif."
+       },
+       {
+        "ru": "хозяина",
+        "base": "хозя'ин",
+        "forme": "nom masculin, accusatif singulier (animé)",
+        "pourquoi": "Être animé masculin : accusatif = génitif (-а)."
+       },
+       {
+        "ru": "квартиры",
+        "base": "кварти'ра",
+        "forme": "nom féminin, génitif singulier",
+        "pourquoi": "Complément du nom : le propriétaire « de l'appartement »."
+       }
+      ],
+      "points": [
+       {
+        "titre": "Перед + instrumental",
+        "explication": "Перед indique ce qui précède immédiatement : перед переездом, перед обедом. До + génitif est plus général (avant, jusqu'à).",
+        "exemples": [
+         {
+          "ru": "Перед обедом я мою руки.",
+          "fr": "Avant le déjeuner, je me lave les mains."
+         }
+        ]
+       },
+       {
+        "titre": "Infinitif perfectif après нужно",
+        "explication": "Pour une action ponctuelle à faire une fois, l'infinitif est perfectif : нужно предупредить. Pour une règle générale ou une habitude, imperfectif : нужно предупреждать заранее.",
+        "exemples": [
+         {
+          "ru": "Нужно позвонить хозяину.",
+          "fr": "Il faut appeler le propriétaire."
+         }
+        ]
+       },
+       {
+        "titre": "L'accusatif animé",
+        "explication": "Pour un être animé masculin, l'accusatif est identique au génitif : предупредить хозяина, ждать соседа.",
+        "exemples": [
+         {
+          "ru": "Я жду соседа.",
+          "fr": "J'attends le voisin."
+         }
+        ]
+       }
+      ],
+      "astuce": "Une démarche à faire une seule fois → infinitif perfectif."
+     }
+    },
+    {
+     "sens": "ru-fr",
+     "fr": "Pour ne pas payer de déménageurs, nous avons décidé de transporter nos affaires nous-mêmes.",
+     "ru": "Чтобы не платить грузчикам, мы решили перевезти вещи сами.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "Мы решили перевезти вещи сами, чтобы сэкономить на грузчиках.",
+        "nuance": "Сэкономить на + prépositionnel = économiser sur ; même idée, formulée positivement."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Чтобы",
+        "base": "что'бы",
+        "forme": "conjonction",
+        "pourquoi": "But : чтобы + infinitif quand le sujet est le même."
+       },
+       {
+        "ru": "не",
+        "base": "не",
+        "forme": "particule de négation",
+        "pourquoi": "Porte sur платить."
+       },
+       {
+        "ru": "платить",
+        "base": "плати'ть",
+        "forme": "verbe imperfectif, infinitif",
+        "pourquoi": "Après не, on préfère l'imperfectif."
+       },
+       {
+        "ru": "грузчикам",
+        "base": "гру'зчик",
+        "forme": "nom masculin, datif pluriel",
+        "pourquoi": "Платить кому ? : la personne payée est au datif."
+       },
+       {
+        "ru": "мы",
+        "base": "мы",
+        "forme": "pronom personnel, nominatif",
+        "pourquoi": "Sujet de la principale."
+       },
+       {
+        "ru": "решили",
+        "base": "реши'ть",
+        "forme": "verbe perfectif, passé pluriel",
+        "pourquoi": "Décision prise : perfectif."
+       },
+       {
+        "ru": "перевезти",
+        "base": "перевезти'",
+        "forme": "verbe perfectif, infinitif",
+        "pourquoi": "Transporter (en véhicule) d'un endroit à un autre."
+       },
+       {
+        "ru": "вещи",
+        "base": "вещь",
+        "forme": "nom féminin, accusatif pluriel",
+        "pourquoi": "Chose : accusatif pluriel = nominatif pluriel."
+       },
+       {
+        "ru": "сами",
+        "base": "сам",
+        "forme": "pronom, nominatif pluriel",
+        "pourquoi": "« Nous-mêmes » : s'accorde avec мы."
+       }
+      ],
+      "points": [
+       {
+        "titre": "Чтобы + infinitif ou + passé",
+        "explication": "Si le sujet est le même dans les deux parties, чтобы est suivi de l'infinitif : чтобы не платить. Si le sujet change, чтобы + passé : чтобы друзья помогли.",
+        "exemples": [
+         {
+          "ru": "Я позвонил, чтобы друзья нам помогли.",
+          "fr": "J'ai appelé pour que mes amis nous aident."
+         }
+        ]
+       },
+       {
+        "titre": "Не + imperfectif",
+        "explication": "Après une négation, l'infinitif est le plus souvent imperfectif : не платить, не опаздывать.",
+        "exemples": [
+         {
+          "ru": "Старайся не опаздывать.",
+          "fr": "Essaie de ne pas être en retard."
+         }
+        ]
+       }
+      ],
+      "astuce": "Même sujet → чтобы + infinitif ; autre sujet → чтобы + passé."
+     }
+    },
+    {
+     "sens": "ru-fr",
+     "fr": "Bien que le nouvel appartement soit plus petit que l'ancien, il nous plaît beaucoup plus.",
+     "ru": "Хотя новая квартира меньше старой, она нам нравится гораздо больше.",
+     "explication": {
+      "variantes": [
+       {
+        "ru": "Новая квартира меньше старой, но нравится нам гораздо больше.",
+        "nuance": "Avec но au lieu de хотя : deux idées juxtaposées, ton plus simple."
+       }
+      ],
+      "mot_a_mot": [
+       {
+        "ru": "Хотя",
+        "base": "хотя'",
+        "forme": "conjonction",
+        "pourquoi": "« Bien que » : en russe, suivi de l'indicatif."
+       },
+       {
+        "ru": "новая",
+        "base": "но'вый",
+        "forme": "adjectif féminin, nominatif singulier",
+        "pourquoi": "S'accorde avec квартира."
+       },
+       {
+        "ru": "квартира",
+        "base": "кварти'ра",
+        "forme": "nom féminin, nominatif singulier",
+        "pourquoi": "Sujet de la subordonnée."
+       },
+       {
+        "ru": "меньше",
+        "base": "ме'ньше",
+        "forme": "comparatif de ма'ленький",
+        "pourquoi": "« Plus petit », forme invariable."
+       },
+       {
+        "ru": "старой",
+        "base": "ста'рый",
+        "forme": "adjectif féminin, génitif singulier",
+        "pourquoi": "Après un comparatif, le second terme peut être au génitif (= чем старая)."
+       },
+       {
+        "ru": "она",
+        "base": "она'",
+        "forme": "pronom personnel féminin, nominatif",
+        "pourquoi": "Reprend квартира (féminin) : « il » en français."
+       },
+       {
+        "ru": "нам",
+        "base": "мы",
+        "forme": "pronom personnel, datif",
+        "pourquoi": "Нравиться + datif de la personne."
+       },
+       {
+        "ru": "нравится",
+        "base": "нра'виться",
+        "forme": "verbe imperfectif, 3e personne du singulier, présent",
+        "pourquoi": "S'accorde avec ce qui plaît (она)."
+       },
+       {
+        "ru": "гораздо",
+        "base": "гора'здо",
+        "forme": "adverbe",
+        "pourquoi": "« Bien, beaucoup » devant un comparatif."
+       },
+       {
+        "ru": "больше",
+        "base": "бо'льше",
+        "forme": "comparatif de мно'го",
+        "pourquoi": "« Plus »."
+       }
+      ],
+      "points": [
+       {
+        "titre": "Comparatif + génitif",
+        "explication": "Après un comparatif, on peut mettre le second terme au génitif sans чем : меньше старой = меньше, чем старая.",
+        "exemples": [
+         {
+          "ru": "Брат старше меня.",
+          "fr": "Mon frère est plus âgé que moi."
+         }
+        ]
+       },
+       {
+        "titre": "Нравиться",
+        "explication": "La personne qui aime est au datif, la chose qui plaît est le sujet : квартира нам нравится.",
+        "exemples": [
+         {
+          "ru": "Мне нравится этот район.",
+          "fr": "Ce quartier me plaît."
+         }
+        ]
+       }
+      ],
+      "astuce": "Гораздо ou намного + comparatif = beaucoup plus."
+     }
+    }
+   ],
+   "image": {
+    "scene": "parc-hiver",
+    "modele": {
+     "ru": "На картинке зимний парк. Всё вокруг покрыто снегом, и снег всё ещё идёт. Ёлки тоже все в снегу. В парке стоит снеговик, которого, видимо, кто-то слепил совсем недавно: на голове у него чёрная шляпа, а вместо носа — морковка. Ребёнок в красном пальто тянет за собой санки. Деревянная скамейка тоже засыпана снегом, так что посидеть на ней вряд ли получится. Скорее всего, ребёнок сейчас пойдёт кататься на санках, а потом вернётся домой замёрзший, но довольный.",
+     "fr": "Sur l'image, on voit un parc en hiver. Tout autour est couvert de neige, et il neige encore. Les sapins aussi sont tout enneigés. Dans le parc, il y a un bonhomme de neige que quelqu'un a sans doute fait tout récemment : il porte un chapeau noir sur la tête et, à la place du nez, une carotte. Un enfant en manteau rouge tire une luge derrière lui. Le banc en bois est lui aussi recouvert de neige, si bien qu'on aurait du mal à s'y asseoir. Très probablement, l'enfant va aller faire de la luge, puis il rentrera à la maison gelé, mais content."
+    },
+    "conseils": [
+     "Relie les éléments avec который : снеговик, которого кто-то слепил (accusatif, car снеговик est complément de слепил).",
+     "Pour imaginer la suite : скорее всего, наверное + futur perfectif (пойдёт, вернётся).",
+     "Вместо + génitif : вместо носа — морковка (à la place du nez, une carotte)."
+    ]
+   },
+   "questions": [
+    {
+     "ru": "Что, по-твоему, лучше: снимать квартиру или купить свою? Почему?",
+     "fr": "À ton avis, qu'est-ce qui est mieux : louer un appartement ou acheter le sien ? Pourquoi ?",
+     "reponses": [
+      {
+       "ru": "По-моему, лучше снимать: так проще переехать, если поменяешь работу.",
+       "fr": "À mon avis, il vaut mieux louer : c'est plus simple de déménager si tu changes de travail."
+      },
+      {
+       "ru": "Я считаю, что лучше купить свою квартиру. Конечно, для этого часто нужно брать ипотеку, но зато ты платишь за своё жильё, а не отдаёшь деньги хозяину. К тому же свою квартиру можно отремонтировать так, как тебе хочется.",
+       "fr": "J'estime qu'il vaut mieux acheter son appartement. Bien sûr, il faut souvent prendre un crédit immobilier, mais en revanche on paie pour son propre logement au lieu de donner de l'argent au propriétaire. De plus, on peut rénover son appartement comme on veut."
+      },
+      {
+       "ru": "Всё зависит от ситуации. Если человек молодой и часто переезжает, ему удобнее снимать. А если у него семья и стабильная работа, имеет смысл купить жильё.",
+       "fr": "Tout dépend de la situation. Si quelqu'un est jeune et déménage souvent, il est plus pratique pour lui de louer. Mais s'il a une famille et un travail stable, il est logique d'acheter un logement."
+      }
+     ],
+     "tournures": [
+      {
+       "ru": "По-моему, …",
+       "fr": "À mon avis, …",
+       "usage": "En début de phrase, suivi d'une virgule, pour donner son opinion."
+      },
+      {
+       "ru": "Я считаю, что…",
+       "fr": "J'estime que…",
+       "usage": "Plus affirmé que я думаю ; toujours une virgule avant что."
+      },
+      {
+       "ru": "зато",
+       "fr": "en revanche (avantage)",
+       "usage": "Introduit un avantage qui compense un inconvénient."
+      },
+      {
+       "ru": "Всё зависит от…",
+       "fr": "Tout dépend de…",
+       "usage": "Pour nuancer : всё зависит от ситуации, от бюджета."
+      }
+     ],
+     "vocabulaire": [
+      {
+       "ru": "жильё",
+       "fr": "logement"
+      },
+      {
+       "ru": "ипоте'ка",
+       "fr": "crédit immobilier"
+      },
+      {
+       "ru": "креди'т",
+       "fr": "crédit, prêt"
+      },
+      {
+       "ru": "удо'бный",
+       "fr": "pratique, commode"
+      },
+      {
+       "ru": "име'ть смысл",
+       "fr": "avoir du sens, valoir la peine"
+      }
+     ],
+     "conseils": [
+      "Donne au moins un argument pour et un argument contre, reliés par зато ou однако.",
+      "Après лучше, mets l'infinitif : лучше снимать, лучше купить.",
+      "Pour une situation imaginée, le conditionnel : если бы у меня были деньги, я бы купил квартиру."
+     ]
+    },
+    {
+     "ru": "Как ты думаешь, легко ли переехать в другую страну?",
+     "fr": "À ton avis, est-il facile de s'installer dans un autre pays ?",
+     "reponses": [
+      {
+       "ru": "Нет, это нелегко: нужно привыкнуть к новому языку и новым правилам.",
+       "fr": "Non, ce n'est pas facile : il faut s'habituer à une nouvelle langue et à de nouvelles règles."
+      },
+      {
+       "ru": "Мне кажется, что самое трудное — это не документы, а одиночество. Когда человек переезжает в другую страну, первые месяцы у него часто нет друзей, и он скучает по родным. Но постепенно он привыкает и находит новых знакомых.",
+       "fr": "Il me semble que le plus difficile, ce ne sont pas les papiers, mais la solitude. Quand on s'installe dans un autre pays, les premiers mois, on n'a souvent pas d'amis et nos proches nous manquent. Mais peu à peu, on s'habitue et on se fait de nouvelles connaissances."
+      },
+      {
+       "ru": "Я думаю, что это зависит от характера. Для открытого человека переезд — это интересное приключение, а не стресс.",
+       "fr": "Je pense que cela dépend du caractère. Pour une personne ouverte, un déménagement est une aventure intéressante, pas un stress."
+      }
+     ],
+     "tournures": [
+      {
+       "ru": "Мне кажется, что…",
+       "fr": "Il me semble que…",
+       "usage": "Pour une opinion prudente ; мне est au datif."
+      },
+      {
+       "ru": "привыкнуть к…",
+       "fr": "s'habituer à",
+       "usage": "К + datif : привыкнуть к новому городу, к климату."
+      },
+      {
+       "ru": "скучать по…",
+       "fr": "regretter, (quelqu'un) me manque",
+       "usage": "По + datif : скучать по семье, по друзьям."
+      },
+      {
+       "ru": "самое трудное — это…",
+       "fr": "le plus difficile, c'est…",
+       "usage": "Pour mettre en avant l'élément principal de ton argument."
+      }
+     ],
+     "vocabulaire": [
+      {
+       "ru": "привы'кнуть",
+       "fr": "s'habituer"
+      },
+      {
+       "ru": "скуча'ть",
+       "fr": "s'ennuyer de, regretter"
+      },
+      {
+       "ru": "одино'чество",
+       "fr": "solitude"
+      },
+      {
+       "ru": "приключе'ние",
+       "fr": "aventure"
+      },
+      {
+       "ru": "хара'ктер",
+       "fr": "caractère"
+      }
+     ],
+     "conseils": [
+      "Привыкнуть est perfectif : я привыкну (futur), я привык (passé masculin, sans -л).",
+      "Structure ta réponse : ton avis, deux arguments, puis une conclusion (поэтому, в итоге)."
+     ]
+    },
+    {
+     "ru": "Где тебе больше нравится жить: в центре города или за городом?",
+     "fr": "Où préfères-tu vivre : en centre-ville ou hors de la ville ?",
+     "reponses": [
+      {
+       "ru": "Мне больше нравится жить в центре, потому что там всё рядом.",
+       "fr": "Je préfère vivre en centre-ville, parce que tout est à proximité."
+      },
+      {
+       "ru": "Я бы выбрал жизнь за городом. Там тише, воздух чище, и можно завести собаку. Правда, придётся каждый день ездить на работу на машине или на поезде, но, по-моему, это того стоит.",
+       "fr": "Je choisirais la vie hors de la ville. C'est plus calme, l'air est plus pur et on peut prendre un chien. Certes, il faudra aller au travail chaque jour en voiture ou en train, mais à mon avis, ça en vaut la peine."
+      },
+      {
+       "ru": "Для меня главное — не место, а люди вокруг. Можно жить в центре и чувствовать себя одиноким, а можно жить в деревне и иметь много друзей.",
+       "fr": "Pour moi, l'essentiel, ce n'est pas le lieu, mais les gens autour. On peut vivre en centre-ville et se sentir seul, comme on peut vivre dans un village et avoir beaucoup d'amis."
+      }
+     ],
+     "tournures": [
+      {
+       "ru": "Я бы выбрал…",
+       "fr": "Je choisirais…",
+       "usage": "Conditionnel pour une préférence imaginée (выбрала pour une femme)."
+      },
+      {
+       "ru": "за городом / за город",
+       "fr": "hors de la ville (lieu / direction)",
+       "usage": "За + instrumental pour le lieu, за + accusatif pour la direction."
+      },
+      {
+       "ru": "это того стоит",
+       "fr": "ça en vaut la peine",
+       "usage": "Pour conclure qu'un inconvénient est acceptable."
+      },
+      {
+       "ru": "придётся…",
+       "fr": "il faudra",
+       "usage": "Obligation au futur, avec le datif de la personne : мне придётся."
+      }
+     ],
+     "vocabulaire": [
+      {
+       "ru": "при'город",
+       "fr": "banlieue"
+      },
+      {
+       "ru": "райо'н",
+       "fr": "quartier"
+      },
+      {
+       "ru": "ти'хий",
+       "fr": "calme, tranquille"
+      },
+      {
+       "ru": "во'здух",
+       "fr": "air"
+      },
+      {
+       "ru": "дере'вня",
+       "fr": "village"
+      }
+     ],
+     "conseils": [
+      "Pour comparer, utilise les comparatifs courts : тише, чище, удобнее, дороже.",
+      "Termine par une conclusion nuancée : в итоге, поэтому, всё-таки."
+     ]
+    }
+   ],
+   "vocabulaire": [
+    {
+     "ru": "перее'зд",
+     "fr": "déménagement",
+     "ex_ru": "Переезд занял целый день.",
+     "ex_fr": "Le déménagement a pris toute une journée."
+    },
+    {
+     "ru": "снима'ть кварти'ру",
+     "fr": "louer un appartement (comme locataire)",
+     "ex_ru": "Мы снимаем квартиру недалеко от вокзала.",
+     "ex_fr": "Nous louons un appartement non loin de la gare."
+    },
+    {
+     "ru": "аре'нда",
+     "fr": "location, loyer",
+     "ex_ru": "Аренда в центре стоит очень дорого.",
+     "ex_fr": "La location en centre-ville coûte très cher."
+    },
+    {
+     "ru": "хозя'ин",
+     "fr": "propriétaire (d'un logement)",
+     "ex_ru": "Хозяин разрешил нам повесить полки.",
+     "ex_fr": "Le propriétaire nous a permis d'installer des étagères."
+    },
+    {
+     "ru": "догово'р",
+     "fr": "contrat, bail",
+     "ex_ru": "Перед подписанием внимательно прочитай договор.",
+     "ex_fr": "Avant de signer, lis attentivement le contrat."
+    },
+    {
+     "ru": "гру'зчик",
+     "fr": "déménageur",
+     "ex_ru": "Грузчики приедут в девять утра.",
+     "ex_fr": "Les déménageurs arriveront à neuf heures du matin."
+    },
+    {
+     "ru": "коро'бка",
+     "fr": "carton, boîte",
+     "ex_ru": "В этой коробке лежит посуда.",
+     "ex_fr": "Dans ce carton, il y a la vaisselle."
+    },
+    {
+     "ru": "ме'бель",
+     "fr": "meubles (féminin, toujours au singulier)",
+     "ex_ru": "Мебель мы купили уже после переезда.",
+     "ex_fr": "Les meubles, nous les avons achetés après le déménagement."
+    }
+   ]
+  }
+ }
+}
